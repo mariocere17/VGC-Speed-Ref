@@ -1,408 +1,416 @@
 {
-  "updated": "2026-12-07T11:18:07.711Z",
+  "updated": "2026-12-08T13:01:23.469Z",
   "format": "championstournaments",
-  "count": 124,
+  "count": 125,
   "pokemon": {
     "Rillaboom": {
-      "usage": 63.61,
+      "usage": 63.62,
       "moves": [
         {
           "name": "Grassy Glide",
-          "pct": 99.205
+          "pct": 99.292
         },
         {
           "name": "Fake Out",
-          "pct": 98.778
+          "pct": 98.693
         },
         {
           "name": "Wood Hammer",
-          "pct": 95.599
+          "pct": 95.969
         },
         {
           "name": "High Horsepower",
-          "pct": 67.971
+          "pct": 67.702
         },
         {
           "name": "U-turn",
-          "pct": 31.112
+          "pct": 31.427
         },
         {
           "name": "Protect",
-          "pct": 3.24
+          "pct": 2.996
         }
       ],
       "items": [
         {
           "name": "Assault Vest",
-          "pct": 85.269
+          "pct": 86.057
         },
         {
           "name": "Miracle Seed",
-          "pct": 7.152
+          "pct": 7.026
         },
         {
           "name": "Life Orb",
-          "pct": 5.196
+          "pct": 4.739
         }
       ],
       "abilities": [
         {
           "name": "Grassy Surge",
-          "pct": 98.533
+          "pct": 98.693
         },
         {
           "name": "Overgrow",
-          "pct": 1.406
+          "pct": 1.253
         }
       ]
     },
     "Sneasler": {
-      "usage": 37.05,
+      "usage": 37.08,
       "moves": [
         {
           "name": "Close Combat",
-          "pct": 99.895
+          "pct": 99.907
         },
         {
           "name": "Protect",
-          "pct": 84.155
+          "pct": 84.019
         },
         {
           "name": "Dire Claw",
-          "pct": 73.242
+          "pct": 73.458
         },
         {
           "name": "Fake Out",
-          "pct": 52.781
+          "pct": 52.804
         },
         {
           "name": "Gunk Shot",
-          "pct": 23.085
+          "pct": 22.991
         },
         {
           "name": "Rock Tomb",
-          "pct": 22.246
+          "pct": 22.336
         },
         {
           "name": "Rock Slide",
-          "pct": 13.956
+          "pct": 14.019
         },
         {
           "name": "Acrobatics",
-          "pct": 9.339
+          "pct": 9.439
         }
       ],
       "items": [
         {
           "name": "White Herb",
-          "pct": 54.355
+          "pct": 54.299
         },
         {
           "name": "Grassy Seed",
-          "pct": 28.751
+          "pct": 28.879
         },
         {
           "name": "Psychic Seed",
-          "pct": 7.03
+          "pct": 6.822
         },
         {
           "name": "Focus Sash",
-          "pct": 6.401
+          "pct": 5.981
         },
         {
           "name": "Electric Seed",
-          "pct": 1.364
+          "pct": 1.776
         }
       ],
       "abilities": [
         {
           "name": "Unburden",
-          "pct": 93.179
+          "pct": 93.458
         },
         {
           "name": "Poison Touch",
-          "pct": 5.142
+          "pct": 4.953
         },
         {
           "name": "Pressure",
-          "pct": 1.679
+          "pct": 1.495
         }
       ]
     },
     "Heatran": {
-      "usage": 32.93,
+      "usage": 32.85,
       "moves": [
         {
           "name": "Earth Power",
-          "pct": 97.285
+          "pct": 97.574
         },
         {
           "name": "Protect",
-          "pct": 94.923
+          "pct": 94.726
         },
         {
           "name": "Heat Wave",
-          "pct": 83.471
+          "pct": 83.439
         },
         {
           "name": "Flash Cannon",
-          "pct": 69.421
+          "pct": 69.409
         },
         {
           "name": "Substitute",
-          "pct": 23.022
+          "pct": 22.679
         },
         {
           "name": "Magma Storm",
-          "pct": 17.119
+          "pct": 17.089
         },
         {
           "name": "Power Gem",
-          "pct": 8.973
+          "pct": 9.072
         },
         {
           "name": "Heavy Slam",
-          "pct": 1.535
+          "pct": 1.582
         }
       ],
       "items": [
         {
           "name": "Shuca Berry",
-          "pct": 50.767
+          "pct": 52.215
         },
         {
           "name": "Life Orb",
-          "pct": 23.377
+          "pct": 23.101
         },
         {
           "name": "Leftovers",
-          "pct": 15.821
+          "pct": 14.768
         },
         {
           "name": "Assault Vest",
-          "pct": 4.014
+          "pct": 4.219
         },
         {
           "name": "Grassy Seed",
-          "pct": 1.181
+          "pct": 1.055
         },
         {
           "name": "Chople Berry",
-          "pct": 1.181
+          "pct": 1.055
         }
       ],
       "abilities": [
         {
           "name": "Flash Fire",
-          "pct": 99.528
+          "pct": 99.578
         }
       ]
     },
     "Whimsicott": {
-      "usage": 27.84,
+      "usage": 27.41,
       "moves": [
         {
           "name": "Tailwind",
-          "pct": 99.302
+          "pct": 99.368
         },
         {
           "name": "Moonblast",
-          "pct": 97.486
+          "pct": 97.598
         },
         {
           "name": "Protect",
-          "pct": 80.168
+          "pct": 80.405
         },
         {
           "name": "Encore",
-          "pct": 76.816
+          "pct": 77.37
         },
         {
           "name": "Charm",
-          "pct": 9.777
+          "pct": 9.861
         },
         {
           "name": "Beat Up",
-          "pct": 9.358
+          "pct": 9.102
         },
         {
           "name": "Fake Tears",
-          "pct": 6.285
+          "pct": 6.068
         },
         {
           "name": "Sunny Day",
-          "pct": 6.006
+          "pct": 5.942
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 92.039
+          "pct": 92.288
         },
         {
           "name": "Occa Berry",
-          "pct": 3.073
+          "pct": 2.781
         },
         {
           "name": "Babiri Berry",
-          "pct": 1.816
+          "pct": 1.77
+        },
+        {
+          "name": "Fairy Feather",
+          "pct": 1.011
         }
       ],
       "abilities": [
         {
           "name": "Prankster",
-          "pct": 99.86
+          "pct": 99.874
         }
       ]
     },
     "Regidrago": {
-      "usage": 25.74,
+      "usage": 25.16,
       "moves": [
         {
           "name": "Dragon Energy",
-          "pct": 99.849
+          "pct": 99.862
         },
         {
           "name": "Earth Power",
-          "pct": 98.64
+          "pct": 98.623
         },
         {
           "name": "Draco Meteor",
-          "pct": 91.39
+          "pct": 91.46
         },
         {
           "name": "Protect",
-          "pct": 80.06
+          "pct": 80.165
         },
         {
           "name": "Dragon Pulse",
-          "pct": 21.752
+          "pct": 21.074
         },
         {
           "name": "Ancient Power",
-          "pct": 5.589
+          "pct": 5.647
+        },
+        {
+          "name": "Hyper Beam",
+          "pct": 1.24
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 47.13
+          "pct": 46.97
         },
         {
           "name": "Dragon Fang",
-          "pct": 32.024
+          "pct": 32.231
         },
         {
           "name": "Choice Scarf",
-          "pct": 13.595
+          "pct": 13.223
         },
         {
           "name": "Choice Specs",
-          "pct": 6.647
+          "pct": 6.887
         }
       ],
       "abilities": [
         {
           "name": "Dragon's Maw",
-          "pct": 99.094
+          "pct": 99.174
         }
       ]
     },
     "Primarina": {
-      "usage": 23.13,
+      "usage": 23.22,
       "moves": [
         {
           "name": "Hyper Voice",
-          "pct": 99.496
+          "pct": 99.254
         },
         {
           "name": "Moonblast",
-          "pct": 98.992
+          "pct": 99.104
         },
         {
           "name": "Protect",
-          "pct": 95.462
+          "pct": 95.522
         },
         {
           "name": "Calm Mind",
-          "pct": 53.613
+          "pct": 53.881
         },
         {
           "name": "Haze",
-          "pct": 32.269
+          "pct": 32.239
         },
         {
           "name": "Aqua Jet",
-          "pct": 5.042
+          "pct": 4.776
         },
         {
           "name": "Dazzling Gleam",
-          "pct": 3.697
+          "pct": 3.881
         },
         {
-          "name": "Ice Beam",
-          "pct": 1.681
+          "name": "Energy Ball",
+          "pct": 1.493
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 59.496
+          "pct": 60
         },
         {
           "name": "Life Orb",
-          "pct": 14.454
+          "pct": 14.776
         },
         {
           "name": "Sitrus Berry",
-          "pct": 13.95
+          "pct": 13.134
         },
         {
           "name": "Mystic Water",
-          "pct": 4.37
+          "pct": 4.478
         },
         {
           "name": "Choice Specs",
-          "pct": 2.857
+          "pct": 2.985
         },
         {
           "name": "Grassy Seed",
-          "pct": 1.513
+          "pct": 1.493
         }
       ],
       "abilities": [
         {
           "name": "Liquid Voice",
-          "pct": 98.319
+          "pct": 98.358
         },
         {
           "name": "Torrent",
-          "pct": 1.681
+          "pct": 1.642
         }
       ]
     },
     "Raichu-Mega-Y": {
-      "usage": 20.61,
+      "usage": 20.65,
       "moves": [
         {
-          "name": "Zap Cannon",
-          "pct": 99.623
+          "name": "Focus Blast",
+          "pct": 99.664
         },
         {
-          "name": "Focus Blast",
-          "pct": 99.623
+          "name": "Zap Cannon",
+          "pct": 99.497
         },
         {
           "name": "Protect",
-          "pct": 99.245
+          "pct": 99.329
         },
         {
           "name": "Fake Out",
-          "pct": 94.34
+          "pct": 94.631
         },
         {
           "name": "Encore",
-          "pct": 4.717
+          "pct": 4.362
         }
       ],
       "items": [
@@ -414,16 +422,93 @@
       "abilities": [
         {
           "name": "Lightning Rod",
-          "pct": 96.038
+          "pct": 96.141
         },
         {
           "name": "No Guard",
-          "pct": 2.453
+          "pct": 2.349
+        },
+        {
+          "name": "Static",
+          "pct": 1.007
+        }
+      ]
+    },
+    "Basculegion": {
+      "usage": 20.17,
+      "moves": [
+        {
+          "name": "Last Respects",
+          "pct": 98.282
+        },
+        {
+          "name": "Aqua Jet",
+          "pct": 94.158
+        },
+        {
+          "name": "Wave Crash",
+          "pct": 85.567
+        },
+        {
+          "name": "Flip Turn",
+          "pct": 58.591
+        },
+        {
+          "name": "Protect",
+          "pct": 39.863
+        },
+        {
+          "name": "Liquidation",
+          "pct": 13.058
+        },
+        {
+          "name": "Psychic Fangs",
+          "pct": 1.718
+        },
+        {
+          "name": "Muddy Water",
+          "pct": 1.546
+        }
+      ],
+      "items": [
+        {
+          "name": "Choice Scarf",
+          "pct": 37.113
+        },
+        {
+          "name": "Choice Band",
+          "pct": 21.821
+        },
+        {
+          "name": "Life Orb",
+          "pct": 13.058
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 13.058
+        },
+        {
+          "name": "Mystic Water",
+          "pct": 10.997
+        },
+        {
+          "name": "Sitrus Berry",
+          "pct": 1.203
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Adaptability",
+          "pct": 89.519
+        },
+        {
+          "name": "Swift Swim",
+          "pct": 10.481
         }
       ]
     },
     "Froslass-Mega": {
-      "usage": 20.3,
+      "usage": 20.06,
       "moves": [
         {
           "name": "Blizzard",
@@ -431,23 +516,23 @@
         },
         {
           "name": "Shadow Ball",
-          "pct": 99.425
+          "pct": 99.482
         },
         {
           "name": "Protect",
-          "pct": 99.234
+          "pct": 99.136
         },
         {
           "name": "Aurora Veil",
-          "pct": 94.444
+          "pct": 94.819
         },
         {
           "name": "Haze",
-          "pct": 2.682
+          "pct": 2.763
         },
         {
           "name": "Taunt",
-          "pct": 1.149
+          "pct": 1.036
         }
       ],
       "items": [
@@ -459,74 +544,78 @@
       "abilities": [
         {
           "name": "Cursed Body",
-          "pct": 82.95
+          "pct": 83.592
         },
         {
           "name": "Snow Cloak",
-          "pct": 12.261
+          "pct": 11.917
         },
         {
           "name": "Snow Warning",
-          "pct": 4.598
+          "pct": 4.318
         }
       ]
     },
     "Regieleki": {
-      "usage": 19.95,
+      "usage": 19.82,
       "moves": [
         {
-          "name": "Electroweb",
-          "pct": 93.762
-        },
-        {
           "name": "Volt Switch",
-          "pct": 92.398
+          "pct": 93.182
         },
         {
-          "name": "Thunderbolt",
-          "pct": 86.745
+          "name": "Electroweb",
+          "pct": 93.007
         },
         {
           "name": "Protect",
-          "pct": 85.38
+          "pct": 86.014
+        },
+        {
+          "name": "Thunderbolt",
+          "pct": 85.315
         },
         {
           "name": "Thunder Cage",
-          "pct": 9.552
+          "pct": 9.266
         },
         {
           "name": "Rising Voltage",
-          "pct": 5.653
+          "pct": 5.594
         },
         {
           "name": "Electro Ball",
-          "pct": 3.509
+          "pct": 3.671
         },
         {
           "name": "Light Screen",
-          "pct": 2.924
+          "pct": 2.972
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 56.92
+          "pct": 57.692
         },
         {
           "name": "Magnet",
-          "pct": 16.179
+          "pct": 14.86
         },
         {
           "name": "Life Orb",
-          "pct": 13.645
+          "pct": 14.51
         },
         {
           "name": "Choice Specs",
-          "pct": 10.526
+          "pct": 9.965
         },
         {
           "name": "Choice Scarf",
-          "pct": 1.17
+          "pct": 1.224
+        },
+        {
+          "name": "Light Clay",
+          "pct": 1.049
         }
       ],
       "abilities": [
@@ -536,135 +625,66 @@
         }
       ]
     },
-    "Basculegion": {
-      "usage": 19.48,
-      "moves": [
-        {
-          "name": "Last Respects",
-          "pct": 98.004
-        },
-        {
-          "name": "Aqua Jet",
-          "pct": 93.812
-        },
-        {
-          "name": "Wave Crash",
-          "pct": 85.429
-        },
-        {
-          "name": "Flip Turn",
-          "pct": 56.687
-        },
-        {
-          "name": "Protect",
-          "pct": 41.517
-        },
-        {
-          "name": "Liquidation",
-          "pct": 12.974
-        },
-        {
-          "name": "Muddy Water",
-          "pct": 1.796
-        },
-        {
-          "name": "Shadow Ball",
-          "pct": 1.796
-        }
-      ],
-      "items": [
-        {
-          "name": "Choice Scarf",
-          "pct": 35.13
-        },
-        {
-          "name": "Choice Band",
-          "pct": 21.956
-        },
-        {
-          "name": "Life Orb",
-          "pct": 14.172
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 12.974
-        },
-        {
-          "name": "Mystic Water",
-          "pct": 11.976
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Adaptability",
-          "pct": 90.22
-        },
-        {
-          "name": "Swift Swim",
-          "pct": 9.78
-        }
-      ]
-    },
     "Incineroar": {
-      "usage": 18.23,
+      "usage": 17.88,
       "moves": [
         {
           "name": "Fake Out",
-          "pct": 99.36
+          "pct": 99.419
         },
         {
           "name": "Flare Blitz",
-          "pct": 95.736
+          "pct": 96.124
         },
         {
           "name": "Parting Shot",
-          "pct": 92.324
+          "pct": 92.829
         },
         {
           "name": "Darkest Lariat",
-          "pct": 42.217
+          "pct": 42.054
         },
         {
           "name": "Throat Chop",
-          "pct": 33.689
+          "pct": 34.69
         },
         {
           "name": "Protect",
-          "pct": 10.661
+          "pct": 10.465
         },
         {
           "name": "Snarl",
-          "pct": 7.249
+          "pct": 6.977
         },
         {
           "name": "Helping Hand",
-          "pct": 5.757
+          "pct": 5.426
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 66.098
+          "pct": 66.86
         },
         {
           "name": "Chople Berry",
-          "pct": 9.595
+          "pct": 9.302
         },
         {
           "name": "Mirror Herb",
-          "pct": 9.382
+          "pct": 8.915
         },
         {
           "name": "Assault Vest",
-          "pct": 4.051
-        },
-        {
-          "name": "Passho Berry",
-          "pct": 1.919
+          "pct": 3.876
         },
         {
           "name": "White Herb",
-          "pct": 1.919
+          "pct": 1.938
+        },
+        {
+          "name": "Passho Berry",
+          "pct": 1.744
         }
       ],
       "abilities": [
@@ -675,7 +695,7 @@
       ]
     },
     "Gholdengo": {
-      "usage": 15.51,
+      "usage": 15.25,
       "moves": [
         {
           "name": "Shadow Ball",
@@ -683,49 +703,49 @@
         },
         {
           "name": "Make It Rain",
-          "pct": 99.499
+          "pct": 99.545
         },
         {
           "name": "Power Gem",
-          "pct": 52.632
+          "pct": 52.273
         },
         {
           "name": "Protect",
-          "pct": 42.857
-        },
-        {
-          "name": "Nasty Plot",
-          "pct": 41.103
+          "pct": 42.955
         },
         {
           "name": "Trick",
-          "pct": 40.852
+          "pct": 41.591
+        },
+        {
+          "name": "Nasty Plot",
+          "pct": 41.364
         },
         {
           "name": "Thunderbolt",
-          "pct": 11.028
+          "pct": 10.909
         },
         {
-          "name": "Dazzling Gleam",
-          "pct": 3.008
+          "name": "Flash Cannon",
+          "pct": 2.955
         }
       ],
       "items": [
         {
           "name": "Choice Specs",
-          "pct": 53.383
+          "pct": 53.182
         },
         {
           "name": "Life Orb",
-          "pct": 34.085
+          "pct": 33.864
         },
         {
           "name": "Metal Coat",
-          "pct": 7.519
+          "pct": 7.955
         },
         {
           "name": "Choice Scarf",
-          "pct": 3.509
+          "pct": 3.636
         }
       ],
       "abilities": [
@@ -736,100 +756,96 @@
       ]
     },
     "Farigiraf": {
-      "usage": 14.27,
+      "usage": 14.52,
       "moves": [
         {
           "name": "Trick Room",
-          "pct": 97.82
+          "pct": 98.091
         },
         {
           "name": "Helping Hand",
-          "pct": 79.837
+          "pct": 80.191
         },
         {
           "name": "Psychic",
-          "pct": 77.929
+          "pct": 76.372
         },
         {
           "name": "Protect",
-          "pct": 64.578
+          "pct": 64.678
         },
         {
           "name": "Thunderbolt",
-          "pct": 20.981
+          "pct": 20.286
         },
         {
           "name": "Imprison",
-          "pct": 10.354
+          "pct": 10.501
         },
         {
           "name": "Hyper Voice",
-          "pct": 10.082
+          "pct": 9.785
         },
         {
           "name": "Expanding Force",
-          "pct": 8.447
+          "pct": 9.308
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 85.559
+          "pct": 84.726
         },
         {
           "name": "Colbur Berry",
-          "pct": 7.084
+          "pct": 7.637
         },
         {
           "name": "Grassy Seed",
-          "pct": 2.725
-        },
-        {
-          "name": "Leftovers",
-          "pct": 1.09
+          "pct": 3.58
         }
       ],
       "abilities": [
         {
           "name": "Armor Tail",
-          "pct": 99.455
+          "pct": 99.523
         }
       ]
     },
     "Charizard-Mega-Y": {
-      "usage": 14.27,
+      "usage": 13.89,
       "moves": [
         {
           "name": "Protect",
-          "pct": 100
+          "pct": 99.751
         },
         {
           "name": "Heat Wave",
-          "pct": 98.093
+          "pct": 98.254
         },
         {
           "name": "Weather Ball",
-          "pct": 96.458
+          "pct": 96.509
         },
         {
           "name": "Solar Beam",
-          "pct": 48.774
+          "pct": 48.13
         },
         {
           "name": "Scorching Sands",
-          "pct": 38.965
+          "pct": 39.9
         },
         {
           "name": "Ancient Power",
-          "pct": 7.629
+          "pct": 7.481
         },
         {
           "name": "Hurricane",
-          "pct": 4.905
+          "pct": 4.988
         },
         {
           "name": "Helping Hand",
-          "pct": 1.907
+          "pct": 1.746
         }
       ],
       "items": [
@@ -841,20 +857,20 @@
       "abilities": [
         {
           "name": "Blaze",
-          "pct": 82.561
+          "pct": 83.292
         },
         {
           "name": "Solar Power",
-          "pct": 11.717
+          "pct": 11.222
         },
         {
           "name": "Drought",
-          "pct": 5.722
+          "pct": 5.486
         }
       ]
     },
     "Floette-Eternal-Mega": {
-      "usage": 12.99,
+      "usage": 12.54,
       "moves": [
         {
           "name": "Protect",
@@ -862,27 +878,27 @@
         },
         {
           "name": "Dazzling Gleam",
-          "pct": 86.527
+          "pct": 85.359
         },
         {
           "name": "Moonblast",
-          "pct": 77.246
+          "pct": 78.177
         },
         {
           "name": "Calm Mind",
-          "pct": 75.749
+          "pct": 76.243
         },
         {
           "name": "Draining Kiss",
-          "pct": 34.132
+          "pct": 34.254
         },
         {
           "name": "Light of Ruin",
-          "pct": 23.653
+          "pct": 23.481
         },
         {
           "name": "Tearful Look",
-          "pct": 1.497
+          "pct": 1.381
         }
       ],
       "items": [
@@ -894,178 +910,178 @@
       "abilities": [
         {
           "name": "Flower Veil",
-          "pct": 97.305
+          "pct": 96.961
         },
         {
           "name": "Fairy Aura",
-          "pct": 2.395
+          "pct": 2.762
         }
       ]
     },
     "Garchomp": {
-      "usage": 12.6,
+      "usage": 12.16,
       "moves": [
         {
           "name": "Dragon Claw",
-          "pct": 96.296
+          "pct": 96.011
         },
         {
           "name": "Rock Slide",
-          "pct": 91.358
+          "pct": 90.883
         },
         {
           "name": "Stomping Tantrum",
-          "pct": 89.198
+          "pct": 88.889
         },
         {
           "name": "Protect",
-          "pct": 48.148
+          "pct": 48.718
         },
         {
           "name": "Earthquake",
-          "pct": 37.963
+          "pct": 37.322
         },
         {
           "name": "Poison Jab",
-          "pct": 19.753
+          "pct": 19.658
         },
         {
           "name": "Rock Tomb",
-          "pct": 4.63
+          "pct": 4.558
         },
         {
-          "name": "Iron Head",
-          "pct": 2.778
+          "name": "Earth Power",
+          "pct": 2.849
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 46.296
+          "pct": 46.724
         },
         {
           "name": "Choice Scarf",
-          "pct": 40.123
+          "pct": 39.886
         },
         {
           "name": "Choice Band",
-          "pct": 7.716
+          "pct": 7.692
         },
         {
           "name": "Sitrus Berry",
-          "pct": 1.852
+          "pct": 1.994
         }
       ],
       "abilities": [
         {
           "name": "Rough Skin",
-          "pct": 97.531
+          "pct": 97.721
         },
         {
           "name": "Sand Veil",
-          "pct": 2.469
+          "pct": 2.279
         }
       ]
     },
     "Kingambit": {
-      "usage": 12.29,
+      "usage": 12.16,
       "moves": [
         {
           "name": "Sucker Punch",
-          "pct": 99.684
+          "pct": 99.715
         },
         {
           "name": "Kowtow Cleave",
-          "pct": 97.785
+          "pct": 97.721
         },
         {
           "name": "Iron Head",
-          "pct": 71.203
-        },
-        {
-          "name": "Low Kick",
-          "pct": 50.633
+          "pct": 71.51
         },
         {
           "name": "Protect",
-          "pct": 50
+          "pct": 50.712
+        },
+        {
+          "name": "Low Kick",
+          "pct": 50.427
         },
         {
           "name": "Swords Dance",
-          "pct": 26.899
+          "pct": 25.926
         },
         {
           "name": "Assurance",
-          "pct": 1.899
+          "pct": 1.709
         }
       ],
       "items": [
         {
-          "name": "Assault Vest",
-          "pct": 28.481
+          "name": "Life Orb",
+          "pct": 28.775
         },
         {
-          "name": "Life Orb",
-          "pct": 27.848
+          "name": "Assault Vest",
+          "pct": 28.49
         },
         {
           "name": "Chople Berry",
-          "pct": 17.089
+          "pct": 16.809
         },
         {
           "name": "Black Glasses",
-          "pct": 13.608
+          "pct": 13.105
         },
         {
           "name": "Focus Sash",
-          "pct": 6.646
+          "pct": 6.838
         },
         {
           "name": "Occa Berry",
-          "pct": 4.747
+          "pct": 4.274
         }
       ],
       "abilities": [
         {
           "name": "Defiant",
-          "pct": 99.367
+          "pct": 99.145
         }
       ]
     },
     "Heatran-Mega": {
-      "usage": 10.89,
+      "usage": 11.09,
       "moves": [
         {
           "name": "Protect",
-          "pct": 98.929
+          "pct": 98.75
+        },
+        {
+          "name": "Earth Power",
+          "pct": 90.625
         },
         {
           "name": "Heat Wave",
           "pct": 90
         },
         {
-          "name": "Earth Power",
-          "pct": 90
-        },
-        {
           "name": "Flash Cannon",
-          "pct": 64.643
+          "pct": 64.063
         },
         {
           "name": "Heavy Slam",
-          "pct": 18.929
+          "pct": 18.125
         },
         {
           "name": "Magma Storm",
-          "pct": 15.357
+          "pct": 17.5
         },
         {
           "name": "Power Gem",
-          "pct": 9.286
+          "pct": 8.75
         },
         {
           "name": "Substitute",
-          "pct": 4.286
+          "pct": 4.375
         }
       ],
       "items": [
@@ -1077,48 +1093,48 @@
       "abilities": [
         {
           "name": "Flash Fire",
-          "pct": 98.929
+          "pct": 98.125
         },
         {
           "name": "Flame Body",
-          "pct": 1.071
+          "pct": 1.25
         }
       ]
     },
     "Salamence-Mega": {
-      "usage": 10.03,
+      "usage": 10.19,
       "moves": [
         {
           "name": "Protect",
-          "pct": 99.612
+          "pct": 99.66
         },
         {
           "name": "Hyper Voice",
-          "pct": 94.961
+          "pct": 94.218
         },
         {
           "name": "Tailwind",
-          "pct": 91.86
+          "pct": 91.837
         },
         {
           "name": "Draco Meteor",
-          "pct": 85.271
+          "pct": 85.034
         },
         {
           "name": "Double-Edge",
-          "pct": 8.527
+          "pct": 9.524
         },
         {
           "name": "Dragon Pulse",
-          "pct": 5.426
+          "pct": 5.102
         },
         {
           "name": "Flamethrower",
-          "pct": 5.039
+          "pct": 4.422
         },
         {
           "name": "Breaking Swipe",
-          "pct": 2.713
+          "pct": 2.381
         }
       ],
       "items": [
@@ -1130,16 +1146,16 @@
       "abilities": [
         {
           "name": "Intimidate",
-          "pct": 97.674
+          "pct": 97.959
         },
         {
           "name": "Aerilate",
-          "pct": 2.326
+          "pct": 2.041
         }
       ]
     },
     "Staraptor-Mega": {
-      "usage": 9.95,
+      "usage": 9.84,
       "moves": [
         {
           "name": "Close Combat",
@@ -1147,27 +1163,27 @@
         },
         {
           "name": "Protect",
-          "pct": 97.656
+          "pct": 97.535
         },
         {
           "name": "Brave Bird",
-          "pct": 93.75
+          "pct": 94.014
         },
         {
           "name": "Tailwind",
-          "pct": 55.859
+          "pct": 56.338
         },
         {
           "name": "Roost",
-          "pct": 43.75
+          "pct": 43.662
         },
         {
           "name": "Dual Wingbeat",
-          "pct": 6.641
+          "pct": 6.338
         },
         {
           "name": "Final Gambit",
-          "pct": 1.172
+          "pct": 1.056
         }
       ],
       "items": [
@@ -1179,48 +1195,48 @@
       "abilities": [
         {
           "name": "Intimidate",
-          "pct": 96.094
+          "pct": 96.479
         },
         {
           "name": "Contrary",
-          "pct": 3.906
+          "pct": 3.521
         }
       ]
     },
     "Tatsugiri-Curly-Mega": {
-      "usage": 6.03,
+      "usage": 5.99,
       "moves": [
         {
           "name": "Protect",
-          "pct": 98.065
+          "pct": 98.266
         },
         {
           "name": "Muddy Water",
-          "pct": 84.516
+          "pct": 84.393
         },
         {
           "name": "Draco Meteor",
-          "pct": 74.194
+          "pct": 72.832
         },
         {
           "name": "Icy Wind",
-          "pct": 48.387
+          "pct": 49.711
         },
         {
           "name": "Dragon Pulse",
-          "pct": 46.452
+          "pct": 45.665
         },
         {
           "name": "Nasty Plot",
-          "pct": 16.129
+          "pct": 16.763
         },
         {
           "name": "Hydro Pump",
-          "pct": 16.129
+          "pct": 16.763
         },
         {
           "name": "Helping Hand",
-          "pct": 5.806
+          "pct": 5.78
         }
       ],
       "items": [
@@ -1232,231 +1248,247 @@
       "abilities": [
         {
           "name": "Commander",
-          "pct": 64.516
+          "pct": 65.896
         },
         {
           "name": "Storm Drain",
-          "pct": 34.839
+          "pct": 33.526
         }
       ]
     },
     "Pelipper": {
-      "usage": 5.44,
+      "usage": 5.82,
       "moves": [
         {
           "name": "Hurricane",
-          "pct": 98.571
+          "pct": 97.619
         },
         {
           "name": "Weather Ball",
-          "pct": 89.286
+          "pct": 88.69
         },
         {
           "name": "Tailwind",
-          "pct": 74.286
+          "pct": 72.619
         },
         {
           "name": "Wide Guard",
-          "pct": 68.571
+          "pct": 70.238
         },
         {
           "name": "Protect",
-          "pct": 26.429
+          "pct": 26.786
         },
         {
           "name": "Helping Hand",
-          "pct": 12.857
+          "pct": 14.286
         },
         {
           "name": "Muddy Water",
-          "pct": 9.286
+          "pct": 9.524
         },
         {
           "name": "Icy Wind",
-          "pct": 5
+          "pct": 4.762
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 35.714
+          "pct": 33.333
         },
         {
           "name": "Focus Sash",
-          "pct": 32.857
+          "pct": 32.143
         },
         {
           "name": "Damp Rock",
-          "pct": 17.857
-        },
-        {
-          "name": "Assault Vest",
-          "pct": 3.571
+          "pct": 22.024
         },
         {
           "name": "Choice Scarf",
           "pct": 3.571
         },
         {
-          "name": "Choice Specs",
-          "pct": 2.143
+          "name": "Assault Vest",
+          "pct": 2.976
+        },
+        {
+          "name": "Life Orb",
+          "pct": 2.381
         }
       ],
       "abilities": [
         {
           "name": "Drizzle",
-          "pct": 100
+          "pct": 99.405
         }
       ]
     },
-    "Dondozo": {
-      "usage": 5.44,
+    "Ninetales-Alola": {
+      "usage": 5.65,
       "moves": [
         {
-          "name": "Order Up",
-          "pct": 95.714
+          "name": "Blizzard",
+          "pct": 94.479
+        },
+        {
+          "name": "Aurora Veil",
+          "pct": 83.436
         },
         {
           "name": "Protect",
-          "pct": 88.571
+          "pct": 63.804
         },
         {
-          "name": "Wave Crash",
-          "pct": 85
+          "name": "Encore",
+          "pct": 52.147
         },
         {
-          "name": "Earthquake",
-          "pct": 69.286
+          "name": "Freeze-Dry",
+          "pct": 40.491
         },
         {
-          "name": "Body Press",
-          "pct": 17.857
+          "name": "Moonblast",
+          "pct": 31.288
         },
         {
-          "name": "Liquidation",
-          "pct": 8.571
+          "name": "Disable",
+          "pct": 15.337
         },
         {
-          "name": "Rock Slide",
-          "pct": 7.857
-        },
-        {
-          "name": "Substitute",
-          "pct": 6.429
+          "name": "Icy Wind",
+          "pct": 7.975
         }
       ],
       "items": [
         {
-          "name": "Leftovers",
-          "pct": 79.286
+          "name": "Light Clay",
+          "pct": 67.485
         },
         {
-          "name": "Sitrus Berry",
-          "pct": 7.143
+          "name": "Focus Sash",
+          "pct": 17.178
+        },
+        {
+          "name": "Choice Scarf",
+          "pct": 7.975
+        },
+        {
+          "name": "Never-Melt Ice",
+          "pct": 3.681
         },
         {
           "name": "Assault Vest",
-          "pct": 5.714
+          "pct": 2.454
         },
         {
-          "name": "Life Orb",
-          "pct": 5
+          "name": "Choice Specs",
+          "pct": 1.227
         }
       ],
       "abilities": [
         {
-          "name": "Unaware",
-          "pct": 80.714
+          "name": "Snow Warning",
+          "pct": 96.933
         },
         {
-          "name": "Oblivious",
-          "pct": 17.857
-        },
-        {
-          "name": "Water Veil",
-          "pct": 1.429
+          "name": "Snow Cloak",
+          "pct": 3.067
         }
       ]
     },
     "Archaludon": {
-      "usage": 5.25,
+      "usage": 5.54,
       "moves": [
         {
           "name": "Electro Shot",
-          "pct": 99.259
+          "pct": 99.375
         },
         {
           "name": "Flash Cannon",
-          "pct": 72.593
+          "pct": 71.875
         },
         {
           "name": "Dragon Pulse",
-          "pct": 65.926
+          "pct": 68.125
         },
         {
           "name": "Snarl",
-          "pct": 62.222
+          "pct": 60.625
         },
         {
           "name": "Protect",
-          "pct": 39.259
-        },
-        {
-          "name": "Draco Meteor",
-          "pct": 28.148
+          "pct": 38.75
         },
         {
           "name": "Aura Sphere",
-          "pct": 27.407
+          "pct": 28.75
         },
         {
-          "name": "Roar",
-          "pct": 1.481
+          "name": "Draco Meteor",
+          "pct": 26.875
+        },
+        {
+          "name": "Thunder",
+          "pct": 1.25
         }
       ],
       "items": [
         {
           "name": "Assault Vest",
-          "pct": 62.963
+          "pct": 62.5
         },
         {
           "name": "Leftovers",
-          "pct": 35.556
+          "pct": 35
+        },
+        {
+          "name": "Rocky Helmet",
+          "pct": 1.25
         }
       ],
       "abilities": [
         {
           "name": "Stamina",
-          "pct": 98.519
+          "pct": 97.5
+        },
+        {
+          "name": "Sturdy",
+          "pct": 1.875
         }
       ]
     },
     "Garchomp-Mega-Z": {
-      "usage": 5.21,
+      "usage": 5.44,
       "moves": [
         {
           "name": "Protect",
-          "pct": 100
+          "pct": 99.363
         },
         {
           "name": "Earth Power",
-          "pct": 99.254
+          "pct": 98.089
         },
         {
           "name": "Power Gem",
-          "pct": 85.821
+          "pct": 85.987
         },
         {
           "name": "Draco Meteor",
-          "pct": 61.94
+          "pct": 64.331
         },
         {
           "name": "Dragon Pulse",
-          "pct": 43.284
+          "pct": 39.49
         },
         {
           "name": "Flamethrower",
-          "pct": 8.955
+          "pct": 8.917
+        },
+        {
+          "name": "Rock Slide",
+          "pct": 1.274
         }
       ],
       "items": [
@@ -1468,281 +1500,139 @@
       "abilities": [
         {
           "name": "Rough Skin",
-          "pct": 96.269
+          "pct": 93.631
         },
         {
           "name": "Levitate",
-          "pct": 2.985
+          "pct": 5.096
+        },
+        {
+          "name": "Sand Veil",
+          "pct": 1.274
         }
       ]
     },
-    "Milotic": {
-      "usage": 5.13,
+    "Dondozo": {
+      "usage": 5.44,
       "moves": [
         {
+          "name": "Order Up",
+          "pct": 94.904
+        },
+        {
           "name": "Protect",
-          "pct": 83.333
+          "pct": 89.172
         },
         {
-          "name": "Scald",
-          "pct": 75
+          "name": "Wave Crash",
+          "pct": 85.35
         },
         {
-          "name": "Ice Beam",
-          "pct": 56.061
+          "name": "Earthquake",
+          "pct": 68.153
         },
         {
-          "name": "Haze",
-          "pct": 48.485
+          "name": "Body Press",
+          "pct": 18.471
         },
         {
-          "name": "Icy Wind",
-          "pct": 46.97
+          "name": "Liquidation",
+          "pct": 8.28
         },
         {
-          "name": "Muddy Water",
-          "pct": 27.273
+          "name": "Rock Slide",
+          "pct": 7.643
         },
         {
-          "name": "Coil",
-          "pct": 20.455
-        },
-        {
-          "name": "Hypnosis",
-          "pct": 18.939
+          "name": "Substitute",
+          "pct": 6.369
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 48.485
+          "pct": 79.618
         },
         {
           "name": "Sitrus Berry",
-          "pct": 32.576
-        },
-        {
-          "name": "Rindo Berry",
-          "pct": 6.061
-        },
-        {
-          "name": "Adrenaline Orb",
-          "pct": 3.788
-        },
-        {
-          "name": "Psychic Seed",
-          "pct": 3.03
-        },
-        {
-          "name": "Flame Orb",
-          "pct": 2.273
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Competitive",
-          "pct": 96.97
-        },
-        {
-          "name": "Marvel Scale",
-          "pct": 3.03
-        }
-      ]
-    },
-    "Sinistcha": {
-      "usage": 4.9,
-      "moves": [
-        {
-          "name": "Matcha Gotcha",
-          "pct": 100
-        },
-        {
-          "name": "Rage Powder",
-          "pct": 98.413
-        },
-        {
-          "name": "Protect",
-          "pct": 60.317
-        },
-        {
-          "name": "Trick Room",
-          "pct": 57.937
-        },
-        {
-          "name": "Life Dew",
-          "pct": 42.063
-        },
-        {
-          "name": "Strength Sap",
-          "pct": 29.365
-        },
-        {
-          "name": "Shadow Ball",
-          "pct": 8.73
-        },
-        {
-          "name": "Scald",
-          "pct": 1.587
-        }
-      ],
-      "items": [
-        {
-          "name": "Sitrus Berry",
-          "pct": 35.714
-        },
-        {
-          "name": "Rocky Helmet",
-          "pct": 24.603
-        },
-        {
-          "name": "Kasib Berry",
-          "pct": 12.698
-        },
-        {
-          "name": "Occa Berry",
-          "pct": 11.905
-        },
-        {
-          "name": "Colbur Berry",
-          "pct": 6.349
-        },
-        {
-          "name": "Leftovers",
-          "pct": 3.968
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Hospitality",
-          "pct": 100
-        }
-      ]
-    },
-    "Ninetales-Alola": {
-      "usage": 4.86,
-      "moves": [
-        {
-          "name": "Blizzard",
-          "pct": 96
-        },
-        {
-          "name": "Aurora Veil",
-          "pct": 81.6
-        },
-        {
-          "name": "Protect",
-          "pct": 60.8
-        },
-        {
-          "name": "Encore",
-          "pct": 51.2
-        },
-        {
-          "name": "Freeze-Dry",
-          "pct": 40.8
-        },
-        {
-          "name": "Moonblast",
-          "pct": 31.2
-        },
-        {
-          "name": "Disable",
-          "pct": 16
-        },
-        {
-          "name": "Icy Wind",
-          "pct": 8.8
-        }
-      ],
-      "items": [
-        {
-          "name": "Light Clay",
-          "pct": 62.4
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 20.8
-        },
-        {
-          "name": "Choice Scarf",
-          "pct": 8
-        },
-        {
-          "name": "Never-Melt Ice",
-          "pct": 4
+          "pct": 7.643
         },
         {
           "name": "Assault Vest",
-          "pct": 3.2
+          "pct": 5.096
         },
         {
-          "name": "Choice Specs",
-          "pct": 1.6
+          "name": "Life Orb",
+          "pct": 5.096
         }
       ],
       "abilities": [
         {
-          "name": "Snow Warning",
-          "pct": 96
+          "name": "Unaware",
+          "pct": 82.166
         },
         {
-          "name": "Snow Cloak",
-          "pct": 4
+          "name": "Oblivious",
+          "pct": 16.561
+        },
+        {
+          "name": "Water Veil",
+          "pct": 1.274
         }
       ]
     },
     "Indeedee-F": {
-      "usage": 4.86,
+      "usage": 5.27,
       "moves": [
         {
           "name": "Follow Me",
-          "pct": 98.4
+          "pct": 96.053
         },
         {
           "name": "Helping Hand",
-          "pct": 83.2
-        },
-        {
-          "name": "Psychic",
-          "pct": 81.6
+          "pct": 82.895
         },
         {
           "name": "Trick Room",
-          "pct": 80.8
+          "pct": 80.263
+        },
+        {
+          "name": "Psychic",
+          "pct": 80.263
         },
         {
           "name": "Protect",
-          "pct": 19.2
-        },
-        {
-          "name": "Psyshock",
-          "pct": 7.2
-        },
-        {
-          "name": "Imprison",
-          "pct": 7.2
+          "pct": 18.421
         },
         {
           "name": "Heal Pulse",
-          "pct": 7.2
+          "pct": 8.553
+        },
+        {
+          "name": "Psyshock",
+          "pct": 6.579
+        },
+        {
+          "name": "Imprison",
+          "pct": 6.579
         }
       ],
       "items": [
         {
           "name": "Rocky Helmet",
-          "pct": 48
+          "pct": 46.711
         },
         {
           "name": "Sitrus Berry",
-          "pct": 24.8
+          "pct": 25.658
         },
         {
           "name": "Psychic Seed",
-          "pct": 20.8
+          "pct": 21.053
         },
         {
           "name": "Colbur Berry",
-          "pct": 4.8
+          "pct": 5.263
         }
       ],
       "abilities": [
@@ -1752,101 +1642,182 @@
         }
       ]
     },
-    "Sylveon": {
-      "usage": 4.47,
+    "Milotic": {
+      "usage": 5.06,
       "moves": [
         {
-          "name": "Hyper Voice",
-          "pct": 99.13
-        },
-        {
-          "name": "Hyper Beam",
-          "pct": 56.522
-        },
-        {
-          "name": "Detect",
-          "pct": 48.696
-        },
-        {
-          "name": "Quick Attack",
-          "pct": 44.348
-        },
-        {
-          "name": "Moonblast",
-          "pct": 39.13
-        },
-        {
           "name": "Protect",
-          "pct": 33.913
+          "pct": 82.877
         },
         {
-          "name": "Yawn",
-          "pct": 28.696
+          "name": "Scald",
+          "pct": 74.658
         },
         {
-          "name": "Calm Mind",
-          "pct": 13.913
+          "name": "Ice Beam",
+          "pct": 53.425
+        },
+        {
+          "name": "Haze",
+          "pct": 49.315
+        },
+        {
+          "name": "Icy Wind",
+          "pct": 46.575
+        },
+        {
+          "name": "Muddy Water",
+          "pct": 27.397
+        },
+        {
+          "name": "Coil",
+          "pct": 21.233
+        },
+        {
+          "name": "Hypnosis",
+          "pct": 19.178
         }
       ],
       "items": [
         {
-          "name": "Fairy Feather",
-          "pct": 73.913
-        },
-        {
-          "name": "Choice Specs",
-          "pct": 17.391
-        },
-        {
-          "name": "Life Orb",
-          "pct": 4.348
-        },
-        {
           "name": "Leftovers",
-          "pct": 3.478
+          "pct": 49.315
+        },
+        {
+          "name": "Sitrus Berry",
+          "pct": 32.192
+        },
+        {
+          "name": "Rindo Berry",
+          "pct": 5.479
+        },
+        {
+          "name": "Adrenaline Orb",
+          "pct": 4.11
+        },
+        {
+          "name": "Psychic Seed",
+          "pct": 3.425
+        },
+        {
+          "name": "Flame Orb",
+          "pct": 2.055
         }
       ],
       "abilities": [
         {
-          "name": "Pixilate",
-          "pct": 99.13
+          "name": "Competitive",
+          "pct": 97.26
+        },
+        {
+          "name": "Marvel Scale",
+          "pct": 2.74
+        }
+      ]
+    },
+    "Sinistcha": {
+      "usage": 4.78,
+      "moves": [
+        {
+          "name": "Matcha Gotcha",
+          "pct": 100
+        },
+        {
+          "name": "Rage Powder",
+          "pct": 98.551
+        },
+        {
+          "name": "Trick Room",
+          "pct": 58.696
+        },
+        {
+          "name": "Protect",
+          "pct": 58.696
+        },
+        {
+          "name": "Life Dew",
+          "pct": 43.478
+        },
+        {
+          "name": "Strength Sap",
+          "pct": 28.986
+        },
+        {
+          "name": "Shadow Ball",
+          "pct": 8.696
+        },
+        {
+          "name": "Scald",
+          "pct": 1.449
+        }
+      ],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "pct": 35.507
+        },
+        {
+          "name": "Rocky Helmet",
+          "pct": 24.638
+        },
+        {
+          "name": "Kasib Berry",
+          "pct": 13.043
+        },
+        {
+          "name": "Occa Berry",
+          "pct": 11.594
+        },
+        {
+          "name": "Colbur Berry",
+          "pct": 5.797
+        },
+        {
+          "name": "Leftovers",
+          "pct": 3.623
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Hospitality",
+          "pct": 100
         }
       ]
     },
     "Latias-Mega": {
-      "usage": 4.28,
+      "usage": 4.33,
       "moves": [
         {
           "name": "Mist Ball",
-          "pct": 93.636
+          "pct": 94.4
         },
         {
           "name": "Protect",
-          "pct": 87.273
+          "pct": 85.6
         },
         {
           "name": "Tailwind",
-          "pct": 53.636
+          "pct": 54.4
         },
         {
           "name": "Draco Meteor",
-          "pct": 47.273
+          "pct": 49.6
         },
         {
           "name": "Dragon Pulse",
-          "pct": 43.636
+          "pct": 41.6
         },
         {
           "name": "Calm Mind",
-          "pct": 34.545
+          "pct": 33.6
         },
         {
           "name": "Recover",
-          "pct": 10
+          "pct": 12.8
         },
         {
           "name": "Aura Sphere",
-          "pct": 8.182
+          "pct": 7.2
         }
       ],
       "items": [
@@ -1862,109 +1833,101 @@
         }
       ]
     },
-    "Terrakion": {
-      "usage": 4.2,
+    "Sylveon": {
+      "usage": 4.3,
       "moves": [
         {
-          "name": "Rock Slide",
-          "pct": 98.148
+          "name": "Hyper Voice",
+          "pct": 99.194
+        },
+        {
+          "name": "Hyper Beam",
+          "pct": 55.645
+        },
+        {
+          "name": "Detect",
+          "pct": 49.194
+        },
+        {
+          "name": "Quick Attack",
+          "pct": 45.161
+        },
+        {
+          "name": "Moonblast",
+          "pct": 38.71
         },
         {
           "name": "Protect",
-          "pct": 75
+          "pct": 33.871
         },
         {
-          "name": "Close Combat",
-          "pct": 52.778
+          "name": "Yawn",
+          "pct": 30.645
         },
         {
-          "name": "Sacred Sword",
-          "pct": 49.074
-        },
-        {
-          "name": "High Horsepower",
-          "pct": 49.074
-        },
-        {
-          "name": "Poison Jab",
-          "pct": 22.222
-        },
-        {
-          "name": "Iron Head",
-          "pct": 14.815
-        },
-        {
-          "name": "Head Smash",
-          "pct": 5.556
+          "name": "Calm Mind",
+          "pct": 13.71
         }
       ],
       "items": [
         {
+          "name": "Fairy Feather",
+          "pct": 75
+        },
+        {
+          "name": "Choice Specs",
+          "pct": 16.935
+        },
+        {
           "name": "Life Orb",
-          "pct": 45.37
+          "pct": 4.032
         },
         {
-          "name": "Focus Sash",
-          "pct": 12.037
-        },
-        {
-          "name": "Choice Band",
-          "pct": 11.111
-        },
-        {
-          "name": "Choice Scarf",
-          "pct": 10.185
-        },
-        {
-          "name": "Expert Belt",
-          "pct": 4.63
-        },
-        {
-          "name": "Assault Vest",
-          "pct": 4.63
+          "name": "Leftovers",
+          "pct": 3.226
         }
       ],
       "abilities": [
         {
-          "name": "Justified",
-          "pct": 100
+          "name": "Pixilate",
+          "pct": 99.194
         }
       ]
     },
     "Tyranitar-Mega": {
-      "usage": 4.2,
+      "usage": 4.12,
       "moves": [
         {
           "name": "Rock Slide",
-          "pct": 98.148
+          "pct": 98.319
         },
         {
           "name": "Knock Off",
-          "pct": 97.222
+          "pct": 97.479
         },
         {
           "name": "Protect",
-          "pct": 97.222
+          "pct": 97.479
         },
         {
           "name": "Dragon Dance",
-          "pct": 51.852
+          "pct": 50.42
         },
         {
           "name": "Low Kick",
-          "pct": 38.889
+          "pct": 40.336
         },
         {
           "name": "High Horsepower",
-          "pct": 5.556
+          "pct": 5.042
+        },
+        {
+          "name": "Fire Punch",
+          "pct": 2.521
         },
         {
           "name": "Crunch",
-          "pct": 2.778
-        },
-        {
-          "name": "Ice Punch",
-          "pct": 1.852
+          "pct": 2.521
         }
       ],
       "items": [
@@ -1980,8 +1943,77 @@
         }
       ]
     },
+    "Terrakion": {
+      "usage": 3.85,
+      "moves": [
+        {
+          "name": "Rock Slide",
+          "pct": 97.297
+        },
+        {
+          "name": "Protect",
+          "pct": 75.676
+        },
+        {
+          "name": "Close Combat",
+          "pct": 53.153
+        },
+        {
+          "name": "Sacred Sword",
+          "pct": 48.649
+        },
+        {
+          "name": "High Horsepower",
+          "pct": 48.649
+        },
+        {
+          "name": "Poison Jab",
+          "pct": 22.523
+        },
+        {
+          "name": "Iron Head",
+          "pct": 14.414
+        },
+        {
+          "name": "Head Smash",
+          "pct": 6.306
+        }
+      ],
+      "items": [
+        {
+          "name": "Life Orb",
+          "pct": 45.946
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 11.712
+        },
+        {
+          "name": "Choice Band",
+          "pct": 10.811
+        },
+        {
+          "name": "Choice Scarf",
+          "pct": 9.91
+        },
+        {
+          "name": "Expert Belt",
+          "pct": 4.505
+        },
+        {
+          "name": "Assault Vest",
+          "pct": 4.505
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Justified",
+          "pct": 100
+        }
+      ]
+    },
     "Excadrill": {
-      "usage": 3.73,
+      "usage": 3.67,
       "moves": [
         {
           "name": "Iron Head",
@@ -1989,122 +2021,106 @@
         },
         {
           "name": "Protect",
-          "pct": 98.958
+          "pct": 99.057
         },
         {
           "name": "High Horsepower",
-          "pct": 96.875
+          "pct": 97.17
         },
         {
           "name": "Rock Slide",
-          "pct": 86.458
+          "pct": 87.736
         },
         {
           "name": "Earthquake",
-          "pct": 9.375
+          "pct": 8.491
         },
         {
           "name": "Megahorn",
-          "pct": 4.167
+          "pct": 3.774
         },
         {
           "name": "Stomping Tantrum",
-          "pct": 2.083
-        },
-        {
-          "name": "Drill Run",
-          "pct": 1.042
+          "pct": 1.887
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 91.667
+          "pct": 92.453
         },
         {
           "name": "Life Orb",
-          "pct": 7.292
-        },
-        {
-          "name": "Expert Belt",
-          "pct": 1.042
+          "pct": 6.604
         }
       ],
       "abilities": [
         {
           "name": "Sand Rush",
-          "pct": 96.875
+          "pct": 97.17
         },
         {
           "name": "Sand Force",
-          "pct": 2.083
-        },
-        {
-          "name": "Mold Breaker",
-          "pct": 1.042
+          "pct": 1.887
         }
       ]
     },
     "Latios": {
-      "usage": 3.54,
+      "usage": 3.6,
       "moves": [
         {
           "name": "Luster Purge",
-          "pct": 98.901
+          "pct": 98.077
         },
         {
           "name": "Draco Meteor",
-          "pct": 84.615
+          "pct": 82.692
         },
         {
           "name": "Protect",
-          "pct": 63.736
+          "pct": 63.462
         },
         {
           "name": "Tailwind",
-          "pct": 54.945
+          "pct": 53.846
         },
         {
           "name": "Aura Sphere",
-          "pct": 32.967
+          "pct": 33.654
         },
         {
           "name": "Dragon Pulse",
-          "pct": 14.286
+          "pct": 15.385
         },
         {
           "name": "Trick",
-          "pct": 8.791
+          "pct": 10.577
         },
         {
-          "name": "Calm Mind",
+          "name": "Ice Beam",
           "pct": 7.692
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 57.143
+          "pct": 54.808
         },
         {
           "name": "Choice Scarf",
-          "pct": 23.077
+          "pct": 24.038
         },
         {
           "name": "Choice Specs",
           "pct": 7.692
         },
         {
-          "name": "Focus Sash",
-          "pct": 3.297
-        },
-        {
           "name": "Haban Berry",
-          "pct": 3.297
+          "pct": 4.808
         },
         {
-          "name": "Sitrus Berry",
-          "pct": 1.099
+          "name": "Focus Sash",
+          "pct": 3.846
         }
       ],
       "abilities": [
@@ -2114,81 +2130,8 @@
         }
       ]
     },
-    "Indeedee": {
-      "usage": 3.38,
-      "moves": [
-        {
-          "name": "Trick Room",
-          "pct": 64.368
-        },
-        {
-          "name": "Helping Hand",
-          "pct": 57.471
-        },
-        {
-          "name": "Follow Me",
-          "pct": 55.172
-        },
-        {
-          "name": "Psychic",
-          "pct": 44.828
-        },
-        {
-          "name": "Expanding Force",
-          "pct": 41.379
-        },
-        {
-          "name": "Protect",
-          "pct": 34.483
-        },
-        {
-          "name": "Hyper Voice",
-          "pct": 18.391
-        },
-        {
-          "name": "Trick",
-          "pct": 16.092
-        }
-      ],
-      "items": [
-        {
-          "name": "Rocky Helmet",
-          "pct": 28.736
-        },
-        {
-          "name": "Choice Scarf",
-          "pct": 17.241
-        },
-        {
-          "name": "Sitrus Berry",
-          "pct": 16.092
-        },
-        {
-          "name": "Psychic Seed",
-          "pct": 13.793
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 12.644
-        },
-        {
-          "name": "Choice Specs",
-          "pct": 4.598
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Psychic Surge",
-          "pct": 96.552
-        },
-        {
-          "name": "Own Tempo",
-          "pct": 3.448
-        }
-      ]
-    },
     "Gengar-Mega": {
-      "usage": 3.34,
+      "usage": 3.33,
       "moves": [
         {
           "name": "Shadow Ball",
@@ -2196,31 +2139,31 @@
         },
         {
           "name": "Protect",
-          "pct": 98.837
+          "pct": 98.958
         },
         {
           "name": "Sludge Bomb",
-          "pct": 84.884
+          "pct": 85.417
         },
         {
           "name": "Perish Song",
-          "pct": 56.977
+          "pct": 54.167
         },
         {
           "name": "Disable",
-          "pct": 25.581
+          "pct": 26.042
         },
         {
           "name": "Substitute",
-          "pct": 13.953
+          "pct": 14.583
         },
         {
           "name": "Icy Wind",
-          "pct": 5.814
+          "pct": 5.208
         },
         {
           "name": "Haze",
-          "pct": 4.651
+          "pct": 4.167
         }
       ],
       "items": [
@@ -2232,16 +2175,89 @@
       "abilities": [
         {
           "name": "Cursed Body",
-          "pct": 96.512
+          "pct": 96.875
         },
         {
           "name": "Shadow Tag",
-          "pct": 3.488
+          "pct": 3.125
+        }
+      ]
+    },
+    "Indeedee": {
+      "usage": 3.15,
+      "moves": [
+        {
+          "name": "Trick Room",
+          "pct": 63.736
+        },
+        {
+          "name": "Helping Hand",
+          "pct": 57.143
+        },
+        {
+          "name": "Follow Me",
+          "pct": 54.945
+        },
+        {
+          "name": "Psychic",
+          "pct": 43.956
+        },
+        {
+          "name": "Expanding Force",
+          "pct": 41.758
+        },
+        {
+          "name": "Protect",
+          "pct": 35.165
+        },
+        {
+          "name": "Hyper Voice",
+          "pct": 17.582
+        },
+        {
+          "name": "Trick",
+          "pct": 16.484
+        }
+      ],
+      "items": [
+        {
+          "name": "Rocky Helmet",
+          "pct": 27.473
+        },
+        {
+          "name": "Choice Scarf",
+          "pct": 17.582
+        },
+        {
+          "name": "Psychic Seed",
+          "pct": 15.385
+        },
+        {
+          "name": "Sitrus Berry",
+          "pct": 15.385
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 12.088
+        },
+        {
+          "name": "Choice Specs",
+          "pct": 4.396
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Psychic Surge",
+          "pct": 96.703
+        },
+        {
+          "name": "Own Tempo",
+          "pct": 3.297
         }
       ]
     },
     "Gardevoir-Mega": {
-      "usage": 3.03,
+      "usage": 3.01,
       "moves": [
         {
           "name": "Protect",
@@ -2249,31 +2265,31 @@
         },
         {
           "name": "Hyper Voice",
-          "pct": 98.718
+          "pct": 98.851
         },
         {
           "name": "Expanding Force",
-          "pct": 89.744
+          "pct": 90.805
         },
         {
           "name": "Thunderbolt",
-          "pct": 29.487
+          "pct": 29.885
         },
         {
           "name": "Trick Room",
-          "pct": 15.385
+          "pct": 14.943
         },
         {
           "name": "Moonblast",
-          "pct": 15.385
+          "pct": 14.943
         },
         {
           "name": "Calm Mind",
-          "pct": 12.821
+          "pct": 12.644
         },
         {
           "name": "Aura Sphere",
-          "pct": 10.256
+          "pct": 10.345
         }
       ],
       "items": [
@@ -2285,24 +2301,24 @@
       "abilities": [
         {
           "name": "Trace",
-          "pct": 73.077
+          "pct": 72.414
         },
         {
           "name": "Synchronize",
-          "pct": 17.949
+          "pct": 19.54
         },
         {
           "name": "Telepathy",
-          "pct": 5.128
+          "pct": 4.598
         },
         {
           "name": "Pixilate",
-          "pct": 3.846
+          "pct": 3.448
         }
       ]
     },
     "Camerupt-Mega": {
-      "usage": 2.99,
+      "usage": 3.01,
       "moves": [
         {
           "name": "Protect",
@@ -2318,15 +2334,19 @@
         },
         {
           "name": "Ancient Power",
-          "pct": 97.403
+          "pct": 96.552
+        },
+        {
+          "name": "Flash Cannon",
+          "pct": 1.149
         },
         {
           "name": "Eruption",
-          "pct": 1.299
+          "pct": 1.149
         },
         {
           "name": "Roar",
-          "pct": 1.299
+          "pct": 1.149
         }
       ],
       "items": [
@@ -2338,135 +2358,78 @@
       "abilities": [
         {
           "name": "Solid Rock",
-          "pct": 79.221
+          "pct": 81.609
         },
         {
           "name": "Magma Armor",
-          "pct": 14.286
+          "pct": 12.644
         },
         {
           "name": "Sheer Force",
-          "pct": 6.494
-        }
-      ]
-    },
-    "Zangoose": {
-      "usage": 2.92,
-      "moves": [
-        {
-          "name": "Facade",
-          "pct": 97.333
-        },
-        {
-          "name": "Fake Out",
-          "pct": 86.667
-        },
-        {
-          "name": "Knock Off",
-          "pct": 57.333
-        },
-        {
-          "name": "Close Combat",
-          "pct": 57.333
-        },
-        {
-          "name": "Protect",
-          "pct": 44
-        },
-        {
-          "name": "Feint",
-          "pct": 13.333
-        },
-        {
-          "name": "Detect",
-          "pct": 9.333
-        },
-        {
-          "name": "Throat Chop",
-          "pct": 6.667
-        }
-      ],
-      "items": [
-        {
-          "name": "Toxic Orb",
-          "pct": 98.667
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 1.333
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Toxic Boost",
-          "pct": 97.333
-        },
-        {
-          "name": "Immunity",
-          "pct": 2.667
+          "pct": 5.747
         }
       ]
     },
     "Latias": {
-      "usage": 2.88,
+      "usage": 2.91,
       "moves": [
         {
           "name": "Mist Ball",
-          "pct": 97.297
+          "pct": 96.429
         },
         {
           "name": "Tailwind",
-          "pct": 90.541
+          "pct": 91.667
         },
         {
           "name": "Draco Meteor",
-          "pct": 67.568
+          "pct": 65.476
         },
         {
           "name": "Protect",
-          "pct": 52.703
+          "pct": 55.952
         },
         {
           "name": "Recover",
-          "pct": 29.73
+          "pct": 28.571
         },
         {
           "name": "Dragon Pulse",
-          "pct": 14.865
+          "pct": 17.857
         },
         {
           "name": "Icy Wind",
-          "pct": 14.865
+          "pct": 13.095
         },
         {
           "name": "Aura Sphere",
-          "pct": 9.459
+          "pct": 8.333
         }
       ],
       "items": [
         {
           "name": "Haban Berry",
-          "pct": 44.595
+          "pct": 46.429
         },
         {
           "name": "Rocky Helmet",
-          "pct": 17.568
-        },
-        {
-          "name": "Leftovers",
-          "pct": 12.162
+          "pct": 15.476
         },
         {
           "name": "Sitrus Berry",
-          "pct": 12.162
+          "pct": 14.286
+        },
+        {
+          "name": "Leftovers",
+          "pct": 10.714
         },
         {
           "name": "Grassy Seed",
-          "pct": 5.405
+          "pct": 4.762
         },
         {
           "name": "Kasib Berry",
-          "pct": 2.703
+          "pct": 2.381
         }
       ],
       "abilities": [
@@ -2476,61 +2439,65 @@
         }
       ]
     },
-    "Glimmora-Mega": {
-      "usage": 2.57,
+    "Zangoose": {
+      "usage": 2.74,
       "moves": [
         {
-          "name": "Power Gem",
-          "pct": 100
+          "name": "Facade",
+          "pct": 97.468
         },
         {
-          "name": "Earth Power",
-          "pct": 98.485
+          "name": "Fake Out",
+          "pct": 86.076
         },
         {
-          "name": "Spiky Shield",
-          "pct": 98.485
+          "name": "Close Combat",
+          "pct": 56.962
         },
         {
-          "name": "Sludge Bomb",
-          "pct": 90.909
-        },
-        {
-          "name": "Sludge Wave",
-          "pct": 4.545
-        },
-        {
-          "name": "Gunk Shot",
-          "pct": 3.03
+          "name": "Knock Off",
+          "pct": 55.696
         },
         {
           "name": "Protect",
-          "pct": 1.515
+          "pct": 44.304
         },
         {
-          "name": "Acid Armor",
-          "pct": 1.515
+          "name": "Feint",
+          "pct": 12.658
+        },
+        {
+          "name": "Detect",
+          "pct": 10.127
+        },
+        {
+          "name": "Throat Chop",
+          "pct": 8.861
         }
       ],
       "items": [
         {
-          "name": "Glimmoranite",
-          "pct": 100
+          "name": "Toxic Orb",
+          "pct": 98.734
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 1.266
         }
       ],
       "abilities": [
         {
-          "name": "Toxic Debris",
-          "pct": 95.455
+          "name": "Toxic Boost",
+          "pct": 97.468
         },
         {
-          "name": "Adaptability",
-          "pct": 4.545
+          "name": "Immunity",
+          "pct": 2.532
         }
       ]
     },
     "Golisopod-Mega": {
-      "usage": 2.53,
+      "usage": 2.7,
       "moves": [
         {
           "name": "Leech Life",
@@ -2538,31 +2505,31 @@
         },
         {
           "name": "Protect",
-          "pct": 92.308
+          "pct": 91.026
         },
         {
           "name": "Iron Head",
-          "pct": 86.154
+          "pct": 87.179
         },
         {
           "name": "Drill Run",
-          "pct": 44.615
+          "pct": 39.744
         },
         {
           "name": "Sucker Punch",
-          "pct": 35.385
+          "pct": 39.744
         },
         {
           "name": "Swords Dance",
-          "pct": 24.615
-        },
-        {
-          "name": "Aqua Jet",
-          "pct": 4.615
+          "pct": 23.077
         },
         {
           "name": "Throat Chop",
-          "pct": 4.615
+          "pct": 5.128
+        },
+        {
+          "name": "Aqua Jet",
+          "pct": 3.846
         }
       ],
       "items": [
@@ -2574,16 +2541,69 @@
       "abilities": [
         {
           "name": "Emergency Exit",
-          "pct": 98.462
+          "pct": 97.436
         },
         {
           "name": "Tough Claws",
-          "pct": 1.538
+          "pct": 2.564
+        }
+      ]
+    },
+    "Glimmora-Mega": {
+      "usage": 2.63,
+      "moves": [
+        {
+          "name": "Power Gem",
+          "pct": 100
+        },
+        {
+          "name": "Earth Power",
+          "pct": 98.684
+        },
+        {
+          "name": "Spiky Shield",
+          "pct": 97.368
+        },
+        {
+          "name": "Sludge Bomb",
+          "pct": 92.105
+        },
+        {
+          "name": "Sludge Wave",
+          "pct": 3.947
+        },
+        {
+          "name": "Gunk Shot",
+          "pct": 2.632
+        },
+        {
+          "name": "Energy Ball",
+          "pct": 1.316
+        },
+        {
+          "name": "Protect",
+          "pct": 1.316
+        }
+      ],
+      "items": [
+        {
+          "name": "Glimmoranite",
+          "pct": 100
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Toxic Debris",
+          "pct": 96.053
+        },
+        {
+          "name": "Adaptability",
+          "pct": 3.947
         }
       ]
     },
     "Grimmsnarl": {
-      "usage": 2.37,
+      "usage": 2.43,
       "moves": [
         {
           "name": "Light Screen",
@@ -2591,41 +2611,41 @@
         },
         {
           "name": "Reflect",
-          "pct": 96.721
+          "pct": 97.143
         },
         {
           "name": "Parting Shot",
-          "pct": 96.721
+          "pct": 97.143
         },
         {
           "name": "Spirit Break",
-          "pct": 86.885
+          "pct": 88.571
         },
         {
           "name": "Fake Out",
-          "pct": 11.475
+          "pct": 10
         },
         {
           "name": "Foul Play",
-          "pct": 3.279
+          "pct": 2.857
         },
         {
           "name": "Sucker Punch",
-          "pct": 3.279
+          "pct": 2.857
         },
         {
           "name": "Misty Terrain",
-          "pct": 1.639
+          "pct": 1.429
         }
       ],
       "items": [
         {
           "name": "Light Clay",
-          "pct": 98.361
+          "pct": 98.571
         },
         {
           "name": "Leftovers",
-          "pct": 1.639
+          "pct": 1.429
         }
       ],
       "abilities": [
@@ -2635,142 +2655,61 @@
         }
       ]
     },
-    "Venusaur": {
-      "usage": 1.98,
+    "Metagross-Mega": {
+      "usage": 2.01,
       "moves": [
         {
-          "name": "Sludge Bomb",
-          "pct": 98.039
+          "name": "Psychic Fangs",
+          "pct": 93.103
         },
         {
           "name": "Protect",
-          "pct": 84.314
+          "pct": 86.207
         },
         {
-          "name": "Sleep Powder",
-          "pct": 72.549
+          "name": "Stomping Tantrum",
+          "pct": 81.034
         },
         {
-          "name": "Earth Power",
-          "pct": 54.902
+          "name": "Iron Head",
+          "pct": 55.172
         },
         {
-          "name": "Leaf Storm",
-          "pct": 50.98
+          "name": "Steel Roller",
+          "pct": 22.414
         },
         {
-          "name": "Solar Beam",
-          "pct": 13.725
+          "name": "Bullet Punch",
+          "pct": 20.69
         },
         {
-          "name": "Energy Ball",
-          "pct": 11.765
+          "name": "Ice Punch",
+          "pct": 10.345
         },
         {
-          "name": "Giga Drain",
-          "pct": 5.882
+          "name": "Meteor Mash",
+          "pct": 5.172
         }
       ],
       "items": [
         {
-          "name": "Focus Sash",
-          "pct": 66.667
-        },
-        {
-          "name": "Life Orb",
-          "pct": 27.451
-        },
-        {
-          "name": "Big Root",
-          "pct": 1.961
-        },
-        {
-          "name": "Wide Lens",
-          "pct": 1.961
-        },
-        {
-          "name": "Sitrus Berry",
-          "pct": 1.961
+          "name": "Metagrossite",
+          "pct": 100
         }
       ],
       "abilities": [
         {
-          "name": "Chlorophyll",
-          "pct": 100
-        }
-      ]
-    },
-    "Volcarona": {
-      "usage": 1.94,
-      "moves": [
-        {
-          "name": "Protect",
-          "pct": 70
+          "name": "Clear Body",
+          "pct": 96.552
         },
         {
-          "name": "Struggle Bug",
-          "pct": 64
-        },
-        {
-          "name": "Rage Powder",
-          "pct": 64
-        },
-        {
-          "name": "Overheat",
-          "pct": 42
-        },
-        {
-          "name": "Heat Wave",
-          "pct": 38
-        },
-        {
-          "name": "Quiver Dance",
-          "pct": 38
-        },
-        {
-          "name": "Tailwind",
-          "pct": 28
-        },
-        {
-          "name": "Fiery Dance",
-          "pct": 20
-        }
-      ],
-      "items": [
-        {
-          "name": "Sitrus Berry",
-          "pct": 24
-        },
-        {
-          "name": "Rocky Helmet",
-          "pct": 22
-        },
-        {
-          "name": "Leftovers",
-          "pct": 18
-        },
-        {
-          "name": "Grassy Seed",
-          "pct": 12
-        },
-        {
-          "name": "Charti Berry",
-          "pct": 12
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 6
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Flame Body",
-          "pct": 100
+          "name": "Tough Claws",
+          "pct": 3.448
         }
       ]
     },
     "Raichu-Mega-X": {
-      "usage": 1.91,
+      "usage": 1.98,
       "moves": [
         {
           "name": "Fake Out",
@@ -2778,31 +2717,31 @@
         },
         {
           "name": "Volt Tackle",
-          "pct": 83.673
+          "pct": 85.965
         },
         {
           "name": "Volt Switch",
-          "pct": 57.143
+          "pct": 63.158
         },
         {
           "name": "Feint",
-          "pct": 48.98
+          "pct": 52.632
         },
         {
           "name": "Protect",
-          "pct": 36.735
+          "pct": 33.333
         },
         {
           "name": "Helping Hand",
-          "pct": 14.286
+          "pct": 12.281
         },
         {
           "name": "Encore",
-          "pct": 10.204
+          "pct": 10.526
         },
         {
           "name": "Rising Voltage",
-          "pct": 10.204
+          "pct": 8.772
         }
       ],
       "items": [
@@ -2814,15 +2753,80 @@
       "abilities": [
         {
           "name": "Lightning Rod",
-          "pct": 93.878
+          "pct": 94.737
         },
         {
           "name": "Static",
-          "pct": 4.082
+          "pct": 3.509
         },
         {
           "name": "Electric Surge",
-          "pct": 2.041
+          "pct": 1.754
+        }
+      ]
+    },
+    "Venusaur": {
+      "usage": 1.94,
+      "moves": [
+        {
+          "name": "Sludge Bomb",
+          "pct": 98.214
+        },
+        {
+          "name": "Protect",
+          "pct": 85.714
+        },
+        {
+          "name": "Sleep Powder",
+          "pct": 73.214
+        },
+        {
+          "name": "Earth Power",
+          "pct": 55.357
+        },
+        {
+          "name": "Leaf Storm",
+          "pct": 51.786
+        },
+        {
+          "name": "Solar Beam",
+          "pct": 12.5
+        },
+        {
+          "name": "Energy Ball",
+          "pct": 10.714
+        },
+        {
+          "name": "Giga Drain",
+          "pct": 5.357
+        }
+      ],
+      "items": [
+        {
+          "name": "Focus Sash",
+          "pct": 64.286
+        },
+        {
+          "name": "Life Orb",
+          "pct": 28.571
+        },
+        {
+          "name": "Wide Lens",
+          "pct": 3.571
+        },
+        {
+          "name": "Big Root",
+          "pct": 1.786
+        },
+        {
+          "name": "Sitrus Berry",
+          "pct": 1.786
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Chlorophyll",
+          "pct": 100
         }
       ]
     },
@@ -2831,181 +2835,181 @@
       "moves": [
         {
           "name": "Expanding Force",
-          "pct": 97.959
+          "pct": 98.182
         },
         {
           "name": "Armor Cannon",
-          "pct": 77.551
+          "pct": 80
         },
         {
           "name": "Protect",
-          "pct": 65.306
+          "pct": 63.636
         },
         {
           "name": "Wide Guard",
-          "pct": 48.98
+          "pct": 52.727
         },
         {
           "name": "Trick Room",
-          "pct": 26.531
+          "pct": 30.909
         },
         {
           "name": "Aura Sphere",
-          "pct": 22.449
+          "pct": 20
         },
         {
           "name": "Heat Wave",
-          "pct": 20.408
+          "pct": 18.182
         },
         {
           "name": "Endure",
-          "pct": 14.286
+          "pct": 12.727
         }
       ],
       "items": [
         {
           "name": "Weakness Policy",
-          "pct": 40.816
+          "pct": 41.818
         },
         {
           "name": "Life Orb",
-          "pct": 26.531
+          "pct": 23.636
         },
         {
           "name": "Focus Sash",
-          "pct": 20.408
+          "pct": 23.636
         },
         {
           "name": "Psychic Seed",
-          "pct": 6.122
+          "pct": 5.455
         },
         {
           "name": "Choice Specs",
-          "pct": 4.082
+          "pct": 3.636
         },
         {
           "name": "Assault Vest",
-          "pct": 2.041
+          "pct": 1.818
         }
       ],
       "abilities": [
         {
-          "name": "Weak Armor",
-          "pct": 51.02
+          "name": "Flash Fire",
+          "pct": 50.909
         },
         {
-          "name": "Flash Fire",
-          "pct": 48.98
+          "name": "Weak Armor",
+          "pct": 49.091
         }
       ]
     },
     "Annihilape": {
-      "usage": 1.83,
+      "usage": 1.84,
       "moves": [
         {
           "name": "Rage Fist",
-          "pct": 76.596
+          "pct": 75.472
         },
         {
           "name": "Protect",
-          "pct": 72.34
+          "pct": 71.698
         },
         {
           "name": "Drain Punch",
-          "pct": 63.83
+          "pct": 66.038
         },
         {
           "name": "Bulk Up",
-          "pct": 59.574
+          "pct": 60.377
         },
         {
           "name": "Close Combat",
-          "pct": 31.915
-        },
-        {
-          "name": "Ice Punch",
-          "pct": 17.021
+          "pct": 30.189
         },
         {
           "name": "Phantom Force",
-          "pct": 17.021
+          "pct": 18.868
         },
         {
-          "name": "Rock Tomb",
-          "pct": 12.766
+          "name": "U-turn",
+          "pct": 15.094
+        },
+        {
+          "name": "Ice Punch",
+          "pct": 15.094
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 48.936
+          "pct": 50.943
         },
         {
           "name": "Choice Scarf",
-          "pct": 19.149
+          "pct": 18.868
         },
         {
           "name": "Leftovers",
-          "pct": 12.766
+          "pct": 11.321
         },
         {
           "name": "Assault Vest",
-          "pct": 10.638
+          "pct": 11.321
         },
         {
           "name": "Focus Sash",
-          "pct": 4.255
+          "pct": 3.774
         },
         {
           "name": "Life Orb",
-          "pct": 2.128
+          "pct": 1.887
         }
       ],
       "abilities": [
         {
           "name": "Defiant",
-          "pct": 97.872
+          "pct": 98.113
         },
         {
           "name": "Vital Spirit",
-          "pct": 2.128
+          "pct": 1.887
         }
       ]
     },
     "Swampert-Mega": {
-      "usage": 1.71,
+      "usage": 1.8,
       "moves": [
         {
           "name": "Protect",
-          "pct": 93.182
+          "pct": 94.231
         },
         {
           "name": "Wave Crash",
-          "pct": 90.909
+          "pct": 92.308
         },
         {
           "name": "Ice Punch",
-          "pct": 79.545
+          "pct": 80.769
         },
         {
           "name": "High Horsepower",
-          "pct": 72.727
+          "pct": 73.077
         },
         {
           "name": "Earthquake",
-          "pct": 34.091
+          "pct": 32.692
         },
         {
           "name": "Liquidation",
-          "pct": 6.818
+          "pct": 5.769
+        },
+        {
+          "name": "Flip Turn",
+          "pct": 3.846
         },
         {
           "name": "Rock Slide",
-          "pct": 4.545
-        },
-        {
-          "name": "Bulk Up",
-          "pct": 4.545
+          "pct": 3.846
         }
       ],
       "items": [
@@ -3017,15 +3021,15 @@
       "abilities": [
         {
           "name": "Torrent",
-          "pct": 70.455
+          "pct": 67.308
         },
         {
           "name": "Damp",
-          "pct": 25
+          "pct": 28.846
         },
         {
           "name": "Swift Swim",
-          "pct": 4.545
+          "pct": 3.846
         }
       ]
     },
@@ -3066,55 +3070,55 @@
         },
         {
           "name": "Tailwind",
-          "pct": 88.889
+          "pct": 91.304
         },
         {
           "name": "Dual Wingbeat",
-          "pct": 66.667
+          "pct": 73.913
         },
         {
           "name": "Protect",
-          "pct": 61.111
+          "pct": 60.87
         },
         {
           "name": "Wide Guard",
-          "pct": 50
+          "pct": 47.826
         },
         {
           "name": "Earthquake",
-          "pct": 5.556
+          "pct": 4.348
         },
         {
           "name": "Earth Power",
-          "pct": 5.556
+          "pct": 4.348
         },
         {
           "name": "Steel Wing",
-          "pct": 5.556
+          "pct": 4.348
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 94.444
+          "pct": 95.652
         },
         {
           "name": "Life Orb",
-          "pct": 5.556
+          "pct": 4.348
         }
       ],
       "abilities": [
         {
           "name": "Unnerve",
-          "pct": 88.889
+          "pct": 91.304
         },
         {
           "name": "Pressure",
-          "pct": 5.556
+          "pct": 4.348
         },
         {
           "name": "Rock Head",
-          "pct": 5.556
+          "pct": 4.348
         }
       ]
     },
@@ -3123,57 +3127,61 @@
       "moves": [
         {
           "name": "Rock Slide",
-          "pct": 100
+          "pct": 95.455
         },
         {
           "name": "Knock Off",
-          "pct": 100
+          "pct": 95.455
         },
         {
           "name": "Low Kick",
-          "pct": 66.667
+          "pct": 63.636
         },
         {
           "name": "Ice Punch",
-          "pct": 38.095
+          "pct": 40.909
         },
         {
           "name": "Protect",
-          "pct": 33.333
+          "pct": 36.364
         },
         {
           "name": "High Horsepower",
-          "pct": 33.333
+          "pct": 31.818
         },
         {
           "name": "Heavy Slam",
-          "pct": 9.524
+          "pct": 9.091
         },
         {
-          "name": "Dragon Tail",
-          "pct": 4.762
+          "name": "Earthquake",
+          "pct": 4.545
         }
       ],
       "items": [
         {
           "name": "Assault Vest",
-          "pct": 57.143
+          "pct": 54.545
         },
         {
           "name": "Chople Berry",
-          "pct": 19.048
+          "pct": 18.182
         },
         {
           "name": "Life Orb",
-          "pct": 9.524
+          "pct": 9.091
         },
         {
           "name": "Choice Scarf",
-          "pct": 9.524
+          "pct": 9.091
+        },
+        {
+          "name": "Weakness Policy",
+          "pct": 4.545
         },
         {
           "name": "Smooth Rock",
-          "pct": 4.762
+          "pct": 4.545
         }
       ],
       "abilities": [
@@ -3241,35 +3249,35 @@
       "moves": [
         {
           "name": "Heat Wave",
-          "pct": 100
+          "pct": 97.619
         },
         {
           "name": "Protect",
-          "pct": 97.297
+          "pct": 95.238
         },
         {
           "name": "Psychic",
-          "pct": 72.973
+          "pct": 73.81
         },
         {
           "name": "Nasty Plot",
-          "pct": 62.162
+          "pct": 64.286
         },
         {
           "name": "Psyshock",
-          "pct": 18.919
-        },
-        {
-          "name": "Encore",
-          "pct": 13.514
+          "pct": 16.667
         },
         {
           "name": "Calm Mind",
-          "pct": 13.514
+          "pct": 14.286
         },
         {
-          "name": "Scorching Sands",
-          "pct": 8.108
+          "name": "Encore",
+          "pct": 11.905
+        },
+        {
+          "name": "Expanding Force",
+          "pct": 7.143
         }
       ],
       "items": [
@@ -3281,15 +3289,15 @@
       "abilities": [
         {
           "name": "Blaze",
-          "pct": 89.189
+          "pct": 90.476
         },
         {
           "name": "Magician",
-          "pct": 8.108
+          "pct": 7.143
         },
         {
           "name": "Levitate",
-          "pct": 2.703
+          "pct": 2.381
         }
       ]
     },
@@ -3302,23 +3310,23 @@
         },
         {
           "name": "Shadow Ball",
-          "pct": 99.425
+          "pct": 99.482
         },
         {
           "name": "Protect",
-          "pct": 99.234
+          "pct": 99.136
         },
         {
           "name": "Aurora Veil",
-          "pct": 94.444
+          "pct": 94.819
         },
         {
           "name": "Haze",
-          "pct": 2.682
+          "pct": 2.763
         },
         {
           "name": "Taunt",
-          "pct": 1.149
+          "pct": 1.036
         }
       ],
       "items": [
@@ -3330,15 +3338,15 @@
       "abilities": [
         {
           "name": "Cursed Body",
-          "pct": 82.95
+          "pct": 83.592
         },
         {
           "name": "Snow Cloak",
-          "pct": 12.261
+          "pct": 11.917
         },
         {
           "name": "Snow Warning",
-          "pct": 4.598
+          "pct": 4.318
         }
       ]
     },
@@ -3347,71 +3355,71 @@
       "moves": [
         {
           "name": "Extreme Speed",
-          "pct": 61.538
+          "pct": 65.909
         },
         {
           "name": "Low Kick",
-          "pct": 41.026
+          "pct": 40.909
         },
         {
           "name": "Dragon Claw",
-          "pct": 41.026
+          "pct": 40.909
         },
         {
           "name": "Ice Spinner",
-          "pct": 35.897
+          "pct": 36.364
         },
         {
           "name": "Haze",
-          "pct": 33.333
-        },
-        {
-          "name": "Scale Shot",
-          "pct": 28.205
+          "pct": 29.545
         },
         {
           "name": "Stomping Tantrum",
-          "pct": 28.205
+          "pct": 29.545
+        },
+        {
+          "name": "Scale Shot",
+          "pct": 27.273
         },
         {
           "name": "Outrage",
-          "pct": 23.077
+          "pct": 25
         }
       ],
       "items": [
         {
           "name": "Choice Band",
-          "pct": 43.59
+          "pct": 47.727
         },
         {
           "name": "Life Orb",
-          "pct": 33.333
+          "pct": 29.545
         },
         {
           "name": "Assault Vest",
-          "pct": 5.128
+          "pct": 4.545
         },
         {
           "name": "Haban Berry",
-          "pct": 2.564
+          "pct": 2.273
+        },
+        {
+          "name": "Rocky Helmet",
+          "pct": 2.273
         },
         {
           "name": "Wide Lens",
-          "pct": 2.564
-        },
-        {
-          "name": "Yache Berry",
-          "pct": 2.564
+          "pct": 2.273
         }
       ],
       "abilities": [
         {
           "name": "Inner Focus",
-          "pct": 79.487
+          "pct": 79.545
         },
         {
           "name": "Multiscale",
-          "pct": 20.513
+          "pct": 20.455
         }
       ]
     },
@@ -3427,23 +3435,32 @@
           "pct": 100
         },
         {
+          "name": "Volt Switch",
+          "pct": 66.667
+        },
+        {
+          "name": "Helping Hand",
+          "pct": 33.333
+        },
+        {
           "name": "Zap Cannon",
-          "pct": 50
+          "pct": 33.333
         },
         {
           "name": "Focus Blast",
-          "pct": 50
+          "pct": 33.333
         },
         {
           "name": "Volt Tackle",
-          "pct": 50
-        },
-        {
-          "name": "Volt Switch",
-          "pct": 50
+          "pct": 33.333
         }
       ],
-      "items": [],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "pct": 33.333
+        }
+      ],
       "abilities": [
         {
           "name": "Lightning Rod",
@@ -3456,71 +3473,71 @@
       "moves": [
         {
           "name": "Follow Me",
-          "pct": 85.714
+          "pct": 82.609
         },
         {
           "name": "Protect",
-          "pct": 80.952
+          "pct": 78.261
         },
         {
           "name": "Super Fang",
-          "pct": 57.143
+          "pct": 56.522
         },
         {
           "name": "Population Bomb",
-          "pct": 42.857
+          "pct": 43.478
         },
         {
           "name": "Helping Hand",
-          "pct": 38.095
+          "pct": 39.13
         },
         {
           "name": "Beat Up",
-          "pct": 23.81
-        },
-        {
-          "name": "Encore",
-          "pct": 19.048
+          "pct": 21.739
         },
         {
           "name": "Bite",
-          "pct": 14.286
+          "pct": 17.391
+        },
+        {
+          "name": "Encore",
+          "pct": 17.391
         }
       ],
       "items": [
         {
           "name": "Wide Lens",
-          "pct": 33.333
+          "pct": 34.783
         },
         {
           "name": "Chople Berry",
-          "pct": 33.333
+          "pct": 30.435
         },
         {
           "name": "Focus Sash",
-          "pct": 14.286
+          "pct": 13.043
         },
         {
           "name": "Sitrus Berry",
-          "pct": 9.524
+          "pct": 8.696
+        },
+        {
+          "name": "Choice Scarf",
+          "pct": 4.348
         },
         {
           "name": "Leftovers",
-          "pct": 4.762
-        },
-        {
-          "name": "Rocky Helmet",
-          "pct": 4.762
+          "pct": 4.348
         }
       ],
       "abilities": [
         {
           "name": "Friend Guard",
-          "pct": 76.19
+          "pct": 73.913
         },
         {
           "name": "Technician",
-          "pct": 23.81
+          "pct": 26.087
         }
       ]
     },
@@ -3533,55 +3550,55 @@
         },
         {
           "name": "Wide Guard",
-          "pct": 80
-        },
-        {
-          "name": "Flip Turn",
-          "pct": 60
+          "pct": 83.333
         },
         {
           "name": "Protect",
-          "pct": 40
+          "pct": 50
         },
         {
-          "name": "Yawn",
-          "pct": 40
-        },
-        {
-          "name": "Wave Crash",
-          "pct": 20
+          "name": "Flip Turn",
+          "pct": 50
         },
         {
           "name": "Ice Punch",
-          "pct": 20
+          "pct": 33.333
+        },
+        {
+          "name": "Yawn",
+          "pct": 33.333
+        },
+        {
+          "name": "Wave Crash",
+          "pct": 16.667
         },
         {
           "name": "Liquidation",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 60
+          "pct": 50
         },
         {
           "name": "Sitrus Berry",
-          "pct": 20
+          "pct": 33.333
         },
         {
           "name": "Rocky Helmet",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "abilities": [
         {
           "name": "Torrent",
-          "pct": 60
+          "pct": 66.667
         },
         {
           "name": "Damp",
-          "pct": 40
+          "pct": 33.333
         }
       ]
     },
@@ -3623,11 +3640,11 @@
       "moves": [
         {
           "name": "Eruption",
-          "pct": 88.889
+          "pct": 90
         },
         {
           "name": "Protect",
-          "pct": 80.556
+          "pct": 80
         },
         {
           "name": "Weather Ball",
@@ -3635,23 +3652,23 @@
         },
         {
           "name": "Earth Power",
-          "pct": 58.333
+          "pct": 57.5
         },
         {
           "name": "Heat Wave",
-          "pct": 33.333
+          "pct": 35
         },
         {
           "name": "Helping Hand",
-          "pct": 22.222
+          "pct": 20
         },
         {
           "name": "Solar Beam",
-          "pct": 13.889
+          "pct": 15
         },
         {
           "name": "Ancient Power",
-          "pct": 8.333
+          "pct": 10
         }
       ],
       "items": [
@@ -3661,23 +3678,23 @@
         },
         {
           "name": "Choice Specs",
-          "pct": 8.333
+          "pct": 7.5
         },
         {
           "name": "Life Orb",
-          "pct": 2.778
+          "pct": 2.5
+        },
+        {
+          "name": "Assault Vest",
+          "pct": 2.5
         },
         {
           "name": "Leftovers",
-          "pct": 2.778
+          "pct": 2.5
         },
         {
           "name": "Sitrus Berry",
-          "pct": 2.778
-        },
-        {
-          "name": "White Herb",
-          "pct": 2.778
+          "pct": 2.5
         }
       ],
       "abilities": [
@@ -3696,57 +3713,57 @@
         },
         {
           "name": "Flare Blitz",
-          "pct": 81.818
+          "pct": 79.167
         },
         {
           "name": "Protect",
-          "pct": 70.455
+          "pct": 70.833
         },
         {
           "name": "Dual Wingbeat",
-          "pct": 45.455
+          "pct": 43.75
         },
         {
           "name": "Brave Bird",
-          "pct": 40.909
+          "pct": 41.667
         },
         {
           "name": "Quick Guard",
-          "pct": 20.455
+          "pct": 20.833
         },
         {
           "name": "Acrobatics",
-          "pct": 11.364
+          "pct": 10.417
         },
         {
-          "name": "Taunt",
-          "pct": 6.818
+          "name": "Heat Wave",
+          "pct": 6.25
         }
       ],
       "items": [
         {
           "name": "Sharp Beak",
-          "pct": 47.727
+          "pct": 45.833
         },
         {
           "name": "Focus Sash",
-          "pct": 18.182
+          "pct": 18.75
         },
         {
           "name": "Expert Belt",
-          "pct": 13.636
+          "pct": 14.583
         },
         {
           "name": "Life Orb",
-          "pct": 11.364
+          "pct": 12.5
         },
         {
           "name": "Nothing",
-          "pct": 6.818
+          "pct": 6.25
         },
         {
           "name": "Charcoal",
-          "pct": 2.273
+          "pct": 2.083
         }
       ],
       "abilities": [
@@ -3765,45 +3782,45 @@
         },
         {
           "name": "Sludge Bomb",
-          "pct": 90.625
+          "pct": 91.429
         },
         {
           "name": "Earth Power",
-          "pct": 87.5
+          "pct": 88.571
         },
         {
           "name": "Spiky Shield",
-          "pct": 81.25
+          "pct": 77.143
         },
         {
           "name": "Mortal Spin",
-          "pct": 31.25
+          "pct": 34.286
         },
         {
           "name": "Protect",
-          "pct": 6.25
+          "pct": 5.714
         },
         {
           "name": "Gunk Shot",
-          "pct": 3.125
+          "pct": 2.857
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 53.125
+          "pct": 48.571
         },
         {
           "name": "Life Orb",
-          "pct": 34.375
+          "pct": 34.286
         },
         {
           "name": "Assault Vest",
-          "pct": 9.375
+          "pct": 14.286
         },
         {
           "name": "Choice Scarf",
-          "pct": 3.125
+          "pct": 2.857
         }
       ],
       "abilities": [
@@ -3818,57 +3835,57 @@
       "moves": [
         {
           "name": "Roost",
-          "pct": 80
+          "pct": 81.25
         },
         {
           "name": "Brave Bird",
-          "pct": 73.333
-        },
-        {
-          "name": "Iron Head",
-          "pct": 53.333
+          "pct": 75
         },
         {
           "name": "Tailwind",
-          "pct": 53.333
+          "pct": 56.25
         },
         {
-          "name": "Body Press",
-          "pct": 46.667
+          "name": "Iron Head",
+          "pct": 50
         },
         {
           "name": "Bulk Up",
-          "pct": 40
+          "pct": 43.75
+        },
+        {
+          "name": "Body Press",
+          "pct": 43.75
         },
         {
           "name": "Power Trip",
-          "pct": 20
+          "pct": 18.75
         },
         {
           "name": "Protect",
-          "pct": 13.333
+          "pct": 12.5
         }
       ],
       "items": [
         {
-          "name": "Psychic Seed",
-          "pct": 40
+          "name": "Leftovers",
+          "pct": 37.5
         },
         {
-          "name": "Leftovers",
-          "pct": 33.333
+          "name": "Psychic Seed",
+          "pct": 37.5
         },
         {
           "name": "Grassy Seed",
-          "pct": 13.333
+          "pct": 12.5
         },
         {
           "name": "Occa Berry",
-          "pct": 6.667
+          "pct": 6.25
         },
         {
           "name": "Rocky Helmet",
-          "pct": 6.667
+          "pct": 6.25
         }
       ],
       "abilities": [
@@ -3916,61 +3933,61 @@
       "moves": [
         {
           "name": "Will-O-Wisp",
-          "pct": 45.455
+          "pct": 48
         },
         {
           "name": "Light Screen",
-          "pct": 40.909
+          "pct": 44
         },
         {
           "name": "Reflect",
-          "pct": 40.909
+          "pct": 44
         },
         {
           "name": "Rain Dance",
-          "pct": 40.909
+          "pct": 40
         },
         {
           "name": "Foul Play",
-          "pct": 40.909
+          "pct": 40
         },
         {
           "name": "Fake Out",
-          "pct": 36.364
+          "pct": 36
         },
         {
           "name": "Encore",
-          "pct": 31.818
+          "pct": 36
         },
         {
           "name": "Quash",
-          "pct": 27.273
+          "pct": 24
         }
       ],
       "items": [
         {
           "name": "Light Clay",
-          "pct": 31.818
+          "pct": 36
         },
         {
           "name": "Sitrus Berry",
-          "pct": 18.182
+          "pct": 16
         },
         {
           "name": "Roseli Berry",
-          "pct": 13.636
+          "pct": 12
+        },
+        {
+          "name": "Mental Herb",
+          "pct": 8
         },
         {
           "name": "Focus Sash",
-          "pct": 9.091
+          "pct": 8
         },
         {
           "name": "Wide Lens",
-          "pct": 9.091
-        },
-        {
-          "name": "Quick Claw",
-          "pct": 4.545
+          "pct": 8
         }
       ],
       "abilities": [
@@ -3989,41 +4006,41 @@
         },
         {
           "name": "Stomping Tantrum",
-          "pct": 87.5
+          "pct": 88.889
         },
         {
           "name": "Bullet Punch",
-          "pct": 75
+          "pct": 77.778
         },
         {
           "name": "Iron Head",
-          "pct": 50
+          "pct": 55.556
         },
         {
           "name": "Meteor Mash",
-          "pct": 37.5
+          "pct": 33.333
         },
         {
           "name": "Ice Punch",
-          "pct": 37.5
+          "pct": 33.333
         },
         {
           "name": "Protect",
-          "pct": 12.5
+          "pct": 11.111
         }
       ],
       "items": [
         {
           "name": "Assault Vest",
-          "pct": 75
+          "pct": 77.778
         },
         {
           "name": "Choice Band",
-          "pct": 12.5
+          "pct": 11.111
         },
         {
           "name": "Weakness Policy",
-          "pct": 12.5
+          "pct": 11.111
         }
       ],
       "abilities": [
@@ -4037,50 +4054,50 @@
       "usage": null,
       "moves": [
         {
-          "name": "Clanging Scales",
-          "pct": 100
-        },
-        {
           "name": "Aura Sphere",
           "pct": 100
         },
         {
           "name": "Protect",
-          "pct": 87.5
+          "pct": 90.909
+        },
+        {
+          "name": "Clanging Scales",
+          "pct": 81.818
         },
         {
           "name": "Clangorous Soul",
-          "pct": 62.5
+          "pct": 54.545
         },
         {
           "name": "Flamethrower",
-          "pct": 25
+          "pct": 36.364
         },
         {
           "name": "Flash Cannon",
-          "pct": 25
+          "pct": 18.182
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 50
-        },
-        {
-          "name": "Choice Specs",
-          "pct": 12.5
-        },
-        {
-          "name": "Life Orb",
-          "pct": 12.5
+          "pct": 45.455
         },
         {
           "name": "Dragon Fang",
-          "pct": 12.5
+          "pct": 27.273
+        },
+        {
+          "name": "Choice Specs",
+          "pct": 9.091
+        },
+        {
+          "name": "Life Orb",
+          "pct": 9.091
         },
         {
           "name": "Haban Berry",
-          "pct": 12.5
+          "pct": 9.091
         }
       ],
       "abilities": [
@@ -4094,54 +4111,54 @@
       "usage": null,
       "moves": [
         {
-          "name": "Dark Pulse",
-          "pct": 92.308
+          "name": "Earth Power",
+          "pct": 93.333
         },
         {
-          "name": "Earth Power",
-          "pct": 92.308
+          "name": "Dark Pulse",
+          "pct": 93.333
         },
         {
           "name": "Draco Meteor",
-          "pct": 76.923
+          "pct": 80
         },
         {
           "name": "Snarl",
-          "pct": 61.538
+          "pct": 66.667
         },
         {
           "name": "Dragon Pulse",
-          "pct": 23.077
+          "pct": 20
         },
         {
           "name": "Tailwind",
-          "pct": 15.385
+          "pct": 13.333
         },
         {
           "name": "Flash Cannon",
-          "pct": 15.385
+          "pct": 13.333
         },
         {
           "name": "Protect",
-          "pct": 15.385
+          "pct": 13.333
         }
       ],
       "items": [
         {
-          "name": "Assault Vest",
-          "pct": 38.462
+          "name": "Choice Scarf",
+          "pct": 46.667
         },
         {
-          "name": "Choice Scarf",
-          "pct": 38.462
+          "name": "Assault Vest",
+          "pct": 33.333
         },
         {
           "name": "Focus Sash",
-          "pct": 15.385
+          "pct": 13.333
         },
         {
           "name": "Life Orb",
-          "pct": 7.692
+          "pct": 6.667
         }
       ],
       "abilities": [
@@ -4196,54 +4213,58 @@
       "usage": null,
       "moves": [
         {
-          "name": "Iron Head",
-          "pct": 100
-        },
-        {
-          "name": "Poltergeist",
-          "pct": 80
-        },
-        {
           "name": "King's Shield",
-          "pct": 80
+          "pct": 83.333
+        },
+        {
+          "name": "Iron Head",
+          "pct": 83.333
         },
         {
           "name": "Wide Guard",
-          "pct": 60
+          "pct": 66.667
+        },
+        {
+          "name": "Poltergeist",
+          "pct": 66.667
         },
         {
           "name": "Shadow Sneak",
-          "pct": 40
+          "pct": 33.333
+        },
+        {
+          "name": "Shadow Ball",
+          "pct": 16.667
+        },
+        {
+          "name": "Flash Cannon",
+          "pct": 16.667
         },
         {
           "name": "Close Combat",
-          "pct": 20
-        },
-        {
-          "name": "Sacred Sword",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "items": [
         {
+          "name": "Life Orb",
+          "pct": 33.333
+        },
+        {
           "name": "Focus Sash",
-          "pct": 20
+          "pct": 16.667
         },
         {
           "name": "Spell Tag",
-          "pct": 20
+          "pct": 16.667
         },
         {
           "name": "Kasib Berry",
-          "pct": 20
-        },
-        {
-          "name": "Life Orb",
-          "pct": 20
+          "pct": 16.667
         },
         {
           "name": "Expert Belt",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "abilities": [
@@ -4262,49 +4283,49 @@
         },
         {
           "name": "Weather Ball",
-          "pct": 82.857
+          "pct": 83.333
         },
         {
           "name": "Muddy Water",
-          "pct": 51.429
+          "pct": 50
         },
         {
           "name": "Perish Song",
-          "pct": 42.857
+          "pct": 41.667
         },
         {
           "name": "Ice Beam",
-          "pct": 37.143
+          "pct": 36.111
         },
         {
           "name": "Haze",
-          "pct": 22.857
+          "pct": 25
         },
         {
           "name": "Encore",
-          "pct": 20
+          "pct": 19.444
         },
         {
           "name": "Helping Hand",
-          "pct": 17.143
+          "pct": 16.667
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 40
+          "pct": 41.667
         },
         {
           "name": "Mystic Water",
-          "pct": 37.143
+          "pct": 36.111
         },
         {
           "name": "Leftovers",
-          "pct": 17.143
+          "pct": 16.667
         },
         {
           "name": "Life Orb",
-          "pct": 5.714
+          "pct": 5.556
         }
       ],
       "abilities": [
@@ -4416,30 +4437,34 @@
           "pct": 100
         },
         {
+          "name": "Last Resort",
+          "pct": 50
+        },
+        {
           "name": "Hammer Arm",
-          "pct": 66.667
+          "pct": 50
         },
         {
           "name": "Double-Edge",
-          "pct": 66.667
+          "pct": 50
         },
         {
           "name": "Sucker Punch",
-          "pct": 33.333
+          "pct": 25
         },
         {
           "name": "Brick Break",
-          "pct": 33.333
-        },
-        {
-          "name": "Last Resort",
-          "pct": 33.333
+          "pct": 25
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 100
+          "pct": 75
+        },
+        {
+          "name": "Silk Scarf",
+          "pct": 25
         }
       ],
       "abilities": [
@@ -4462,15 +4487,15 @@
         },
         {
           "name": "Dazzling Gleam",
-          "pct": 88.571
+          "pct": 83.721
         },
         {
           "name": "Weather Ball",
-          "pct": 85.714
+          "pct": 83.721
         },
         {
           "name": "Earth Power",
-          "pct": 25.714
+          "pct": 32.558
         }
       ],
       "items": [
@@ -4482,11 +4507,11 @@
       "abilities": [
         {
           "name": "Overgrow",
-          "pct": 60
+          "pct": 53.488
         },
         {
           "name": "Leaf Guard",
-          "pct": 40
+          "pct": 46.512
         }
       ]
     },
@@ -4561,59 +4586,59 @@
       "moves": [
         {
           "name": "Infestation",
-          "pct": 96.154
+          "pct": 96.667
         },
         {
           "name": "Toxic",
-          "pct": 92.308
+          "pct": 93.333
         },
         {
           "name": "Baneful Bunker",
-          "pct": 88.462
+          "pct": 90
         },
         {
           "name": "Wide Guard",
-          "pct": 76.923
+          "pct": 80
         },
         {
           "name": "Recover",
-          "pct": 23.077
+          "pct": 20
         },
         {
           "name": "Haze",
-          "pct": 11.538
+          "pct": 10
         },
         {
           "name": "Stockpile",
-          "pct": 7.692
+          "pct": 6.667
         },
         {
           "name": "Cross Poison",
-          "pct": 3.846
+          "pct": 3.333
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 92.308
+          "pct": 93.333
         },
         {
           "name": "Rocky Helmet",
-          "pct": 3.846
+          "pct": 3.333
         },
         {
           "name": "Sitrus Berry",
-          "pct": 3.846
+          "pct": 3.333
         }
       ],
       "abilities": [
         {
           "name": "Regenerator",
-          "pct": 96.154
+          "pct": 96.667
         },
         {
           "name": "Merciless",
-          "pct": 3.846
+          "pct": 3.333
         }
       ]
     },
@@ -4622,55 +4647,55 @@
       "moves": [
         {
           "name": "Sleep Powder",
-          "pct": 91.667
+          "pct": 92.308
         },
         {
           "name": "Hurricane",
-          "pct": 83.333
+          "pct": 84.615
         },
         {
           "name": "Rage Powder",
-          "pct": 58.333
+          "pct": 61.538
         },
         {
           "name": "Protect",
-          "pct": 58.333
-        },
-        {
-          "name": "Tailwind",
-          "pct": 33.333
+          "pct": 53.846
         },
         {
           "name": "Rain Dance",
-          "pct": 25
+          "pct": 30.769
+        },
+        {
+          "name": "Tailwind",
+          "pct": 30.769
         },
         {
           "name": "Struggle Bug",
-          "pct": 16.667
+          "pct": 15.385
         },
         {
           "name": "Bug Buzz",
-          "pct": 16.667
+          "pct": 15.385
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 66.667
+          "pct": 61.538
         },
         {
           "name": "Choice Scarf",
-          "pct": 33.333
+          "pct": 38.462
         }
       ],
       "abilities": [
         {
           "name": "Compound Eyes",
-          "pct": 91.667
+          "pct": 92.308
         },
         {
           "name": "Friend Guard",
-          "pct": 8.333
+          "pct": 7.692
         }
       ]
     },
@@ -4683,59 +4708,59 @@
         },
         {
           "name": "Shadow Sneak",
-          "pct": 80
+          "pct": 83.333
         },
         {
-          "name": "Poltergeist",
-          "pct": 40
-        },
-        {
-          "name": "Swords Dance",
-          "pct": 40
+          "name": "Close Combat",
+          "pct": 33.333
         },
         {
           "name": "Protect",
-          "pct": 20
+          "pct": 33.333
+        },
+        {
+          "name": "Poltergeist",
+          "pct": 33.333
+        },
+        {
+          "name": "Swords Dance",
+          "pct": 33.333
         },
         {
           "name": "Psycho Cut",
-          "pct": 20
+          "pct": 16.667
         },
         {
           "name": "Shadow Claw",
-          "pct": 20
-        },
-        {
-          "name": "Throat Chop",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "items": [
         {
-          "name": "Focus Sash",
-          "pct": 40
+          "name": "Life Orb",
+          "pct": 33.333
         },
         {
-          "name": "Life Orb",
-          "pct": 20
+          "name": "Focus Sash",
+          "pct": 33.333
         },
         {
           "name": "Choice Band",
-          "pct": 20
+          "pct": 16.667
         },
         {
           "name": "Charcoal",
-          "pct": 20
+          "pct": 16.667
         }
       ],
       "abilities": [
         {
           "name": "Flash Fire",
-          "pct": 60
+          "pct": 66.667
         },
         {
           "name": "Weak Armor",
-          "pct": 40
+          "pct": 33.333
         }
       ]
     },
@@ -4744,61 +4769,61 @@
       "moves": [
         {
           "name": "Triple Axel",
-          "pct": 92.308
+          "pct": 93.103
         },
         {
           "name": "Power Whip",
-          "pct": 80.769
+          "pct": 82.759
         },
         {
           "name": "Protect",
-          "pct": 34.615
+          "pct": 34.483
         },
         {
           "name": "Low Kick",
-          "pct": 30.769
+          "pct": 31.034
         },
         {
           "name": "Zen Headbutt",
-          "pct": 30.769
-        },
-        {
-          "name": "Taunt",
-          "pct": 26.923
+          "pct": 27.586
         },
         {
           "name": "High Jump Kick",
-          "pct": 23.077
+          "pct": 24.138
+        },
+        {
+          "name": "Taunt",
+          "pct": 24.138
         },
         {
           "name": "Low Sweep",
-          "pct": 23.077
+          "pct": 24.138
         }
       ],
       "items": [
         {
           "name": "Wide Lens",
-          "pct": 38.462
+          "pct": 37.931
         },
         {
           "name": "Choice Scarf",
-          "pct": 34.615
+          "pct": 34.483
         },
         {
           "name": "Focus Sash",
-          "pct": 7.692
+          "pct": 6.897
+        },
+        {
+          "name": "Choice Band",
+          "pct": 6.897
         },
         {
           "name": "Assault Vest",
-          "pct": 7.692
+          "pct": 6.897
         },
         {
           "name": "Quick Claw",
-          "pct": 3.846
-        },
-        {
-          "name": "Zoom Lens",
-          "pct": 3.846
+          "pct": 3.448
         }
       ],
       "abilities": [
@@ -4873,38 +4898,38 @@
           "pct": 100
         },
         {
-          "name": "Ice Fang",
-          "pct": 50
-        },
-        {
-          "name": "Dragon Dance",
-          "pct": 50
-        },
-        {
-          "name": "Scary Face",
-          "pct": 50
-        },
-        {
           "name": "Thunder Wave",
-          "pct": 50
+          "pct": 66.667
         },
         {
           "name": "Protect",
-          "pct": 50
+          "pct": 66.667
         },
         {
           "name": "Taunt",
-          "pct": 50
+          "pct": 66.667
+        },
+        {
+          "name": "Ice Fang",
+          "pct": 33.333
+        },
+        {
+          "name": "Dragon Dance",
+          "pct": 33.333
+        },
+        {
+          "name": "Scary Face",
+          "pct": 33.333
         }
       ],
       "items": [
         {
-          "name": "Adrenaline Orb",
-          "pct": 50
+          "name": "Leftovers",
+          "pct": 66.667
         },
         {
-          "name": "Leftovers",
-          "pct": 50
+          "name": "Adrenaline Orb",
+          "pct": 33.333
         }
       ],
       "abilities": [
@@ -4918,60 +4943,68 @@
       "usage": null,
       "moves": [
         {
-          "name": "Follow Me",
-          "pct": 100
-        },
-        {
           "name": "Protect",
           "pct": 100
         },
         {
+          "name": "Follow Me",
+          "pct": 93.333
+        },
+        {
           "name": "Moonblast",
-          "pct": 91.667
+          "pct": 86.667
         },
         {
           "name": "Helping Hand",
-          "pct": 66.667
-        },
-        {
-          "name": "Ice Beam",
-          "pct": 16.667
-        },
-        {
-          "name": "Grass Knot",
-          "pct": 8.333
+          "pct": 60
         },
         {
           "name": "Life Dew",
-          "pct": 8.333
+          "pct": 13.333
         },
         {
-          "name": "Thunder Wave",
-          "pct": 8.333
+          "name": "Grass Knot",
+          "pct": 13.333
+        },
+        {
+          "name": "Ice Beam",
+          "pct": 13.333
+        },
+        {
+          "name": "Calm Mind",
+          "pct": 6.667
         }
       ],
       "items": [
         {
           "name": "Rocky Helmet",
-          "pct": 75
-        },
-        {
-          "name": "Babiri Berry",
-          "pct": 8.333
+          "pct": 60
         },
         {
           "name": "Sitrus Berry",
-          "pct": 8.333
+          "pct": 13.333
         },
         {
           "name": "Leftovers",
-          "pct": 8.333
+          "pct": 13.333
+        },
+        {
+          "name": "Life Orb",
+          "pct": 6.667
+        },
+        {
+          "name": "Babiri Berry",
+          "pct": 6.667
         }
       ],
       "abilities": [
         {
           "name": "Unaware",
-          "pct": 100
+          "pct": 93.333
+        },
+        {
+          "name": "Magic Guard",
+          "pct": 6.667
         }
       ]
     },
@@ -4984,45 +5017,45 @@
         },
         {
           "name": "Knock Off",
-          "pct": 72.727
-        },
-        {
-          "name": "Play Rough",
-          "pct": 72.727
+          "pct": 76.923
         },
         {
           "name": "U-turn",
-          "pct": 63.636
+          "pct": 69.231
         },
         {
-          "name": "Thunder Punch",
-          "pct": 27.273
-        },
-        {
-          "name": "Night Slash",
-          "pct": 27.273
+          "name": "Play Rough",
+          "pct": 69.231
         },
         {
           "name": "Triple Axel",
-          "pct": 27.273
+          "pct": 30.769
+        },
+        {
+          "name": "Thunder Punch",
+          "pct": 23.077
+        },
+        {
+          "name": "Night Slash",
+          "pct": 23.077
         },
         {
           "name": "Low Kick",
-          "pct": 9.091
+          "pct": 7.692
         }
       ],
       "items": [
         {
           "name": "Choice Band",
-          "pct": 54.545
-        },
-        {
-          "name": "Focus Sash",
-          "pct": 27.273
+          "pct": 53.846
         },
         {
           "name": "Choice Scarf",
-          "pct": 18.182
+          "pct": 23.077
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 23.077
         }
       ],
       "abilities": [
@@ -5032,40 +5065,109 @@
         }
       ]
     },
+    "Volcarona": {
+      "usage": null,
+      "moves": [
+        {
+          "name": "Protect",
+          "pct": 68.627
+        },
+        {
+          "name": "Struggle Bug",
+          "pct": 64.706
+        },
+        {
+          "name": "Rage Powder",
+          "pct": 64.706
+        },
+        {
+          "name": "Overheat",
+          "pct": 43.137
+        },
+        {
+          "name": "Heat Wave",
+          "pct": 37.255
+        },
+        {
+          "name": "Quiver Dance",
+          "pct": 37.255
+        },
+        {
+          "name": "Tailwind",
+          "pct": 29.412
+        },
+        {
+          "name": "Fiery Dance",
+          "pct": 19.608
+        }
+      ],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "pct": 23.529
+        },
+        {
+          "name": "Rocky Helmet",
+          "pct": 23.529
+        },
+        {
+          "name": "Leftovers",
+          "pct": 17.647
+        },
+        {
+          "name": "Grassy Seed",
+          "pct": 11.765
+        },
+        {
+          "name": "Charti Berry",
+          "pct": 11.765
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 5.882
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Flame Body",
+          "pct": 100
+        }
+      ]
+    },
     "Salamence": {
       "usage": null,
       "moves": [
         {
           "name": "Protect",
-          "pct": 99.612
+          "pct": 99.66
         },
         {
           "name": "Hyper Voice",
-          "pct": 94.961
+          "pct": 94.218
         },
         {
           "name": "Tailwind",
-          "pct": 91.86
+          "pct": 91.837
         },
         {
           "name": "Draco Meteor",
-          "pct": 85.271
+          "pct": 85.034
         },
         {
           "name": "Double-Edge",
-          "pct": 8.527
+          "pct": 9.524
         },
         {
           "name": "Dragon Pulse",
-          "pct": 5.426
+          "pct": 5.102
         },
         {
           "name": "Flamethrower",
-          "pct": 5.039
+          "pct": 4.422
         },
         {
           "name": "Breaking Swipe",
-          "pct": 2.713
+          "pct": 2.381
         }
       ],
       "items": [
@@ -5077,11 +5179,11 @@
       "abilities": [
         {
           "name": "Intimidate",
-          "pct": 97.674
+          "pct": 97.959
         },
         {
           "name": "Aerilate",
-          "pct": 2.326
+          "pct": 2.041
         }
       ]
     },
@@ -5147,75 +5249,75 @@
       "moves": [
         {
           "name": "U-turn",
-          "pct": 71.875
+          "pct": 71.429
         },
         {
           "name": "Phantom Force",
-          "pct": 65.625
+          "pct": 62.857
         },
         {
           "name": "Dragon Darts",
-          "pct": 59.375
-        },
-        {
-          "name": "Draco Meteor",
-          "pct": 31.25
+          "pct": 57.143
         },
         {
           "name": "Shadow Ball",
-          "pct": 31.25
+          "pct": 34.286
+        },
+        {
+          "name": "Draco Meteor",
+          "pct": 31.429
         },
         {
           "name": "Will-O-Wisp",
-          "pct": 25
-        },
-        {
-          "name": "Steel Wing",
-          "pct": 21.875
+          "pct": 25.714
         },
         {
           "name": "Light Screen",
-          "pct": 21.875
+          "pct": 22.857
+        },
+        {
+          "name": "Steel Wing",
+          "pct": 20
         }
       ],
       "items": [
         {
           "name": "Choice Band",
-          "pct": 62.5
+          "pct": 60
         },
         {
           "name": "Life Orb",
-          "pct": 15.625
+          "pct": 17.143
         },
         {
           "name": "Choice Specs",
-          "pct": 6.25
+          "pct": 8.571
         },
         {
           "name": "Focus Sash",
-          "pct": 6.25
+          "pct": 5.714
         },
         {
           "name": "Choice Scarf",
-          "pct": 3.125
+          "pct": 2.857
         },
         {
           "name": "Sitrus Berry",
-          "pct": 3.125
+          "pct": 2.857
         }
       ],
       "abilities": [
         {
           "name": "Clear Body",
-          "pct": 81.25
+          "pct": 82.857
         },
         {
           "name": "Infiltrator",
-          "pct": 15.625
+          "pct": 14.286
         },
         {
           "name": "Cursed Body",
-          "pct": 3.125
+          "pct": 2.857
         }
       ]
     },
@@ -5224,45 +5326,45 @@
       "moves": [
         {
           "name": "Wave Crash",
-          "pct": 85.714
+          "pct": 87.5
         },
         {
           "name": "Jet Punch",
-          "pct": 85.714
+          "pct": 87.5
         },
         {
           "name": "Flip Turn",
-          "pct": 71.429
+          "pct": 62.5
         },
         {
           "name": "Close Combat",
-          "pct": 71.429
+          "pct": 62.5
         },
         {
           "name": "Haze",
-          "pct": 28.571
+          "pct": 37.5
         },
         {
           "name": "Protect",
-          "pct": 28.571
+          "pct": 37.5
         },
         {
           "name": "Ice Punch",
-          "pct": 28.571
+          "pct": 25
         }
       ],
       "items": [
         {
-          "name": "Choice Band",
-          "pct": 42.857
+          "name": "Mystic Water",
+          "pct": 37.5
         },
         {
-          "name": "Mystic Water",
-          "pct": 28.571
+          "name": "Choice Band",
+          "pct": 37.5
         },
         {
           "name": "Choice Scarf",
-          "pct": 28.571
+          "pct": 25
         }
       ],
       "abilities": [
@@ -5289,15 +5391,19 @@
         },
         {
           "name": "Ancient Power",
-          "pct": 97.403
+          "pct": 96.552
+        },
+        {
+          "name": "Flash Cannon",
+          "pct": 1.149
         },
         {
           "name": "Eruption",
-          "pct": 1.299
+          "pct": 1.149
         },
         {
           "name": "Roar",
-          "pct": 1.299
+          "pct": 1.149
         }
       ],
       "items": [
@@ -5309,15 +5415,15 @@
       "abilities": [
         {
           "name": "Solid Rock",
-          "pct": 79.221
+          "pct": 81.609
         },
         {
           "name": "Magma Armor",
-          "pct": 14.286
+          "pct": 12.644
         },
         {
           "name": "Sheer Force",
-          "pct": 6.494
+          "pct": 5.747
         }
       ]
     },
@@ -5325,50 +5431,54 @@
       "usage": null,
       "moves": [
         {
-          "name": "Play Rough",
-          "pct": 100
-        },
-        {
           "name": "Shadow Claw",
-          "pct": 66.667
+          "pct": 75
         },
         {
           "name": "Trick Room",
-          "pct": 66.667
+          "pct": 75
         },
         {
-          "name": "Drain Punch",
-          "pct": 33.333
-        },
-        {
-          "name": "Swords Dance",
-          "pct": 33.333
+          "name": "Play Rough",
+          "pct": 75
         },
         {
           "name": "Taunt",
-          "pct": 33.333
+          "pct": 50
+        },
+        {
+          "name": "Will-O-Wisp",
+          "pct": 25
+        },
+        {
+          "name": "Drain Punch",
+          "pct": 25
+        },
+        {
+          "name": "Swords Dance",
+          "pct": 25
         },
         {
           "name": "Shadow Sneak",
-          "pct": 33.333
-        },
-        {
-          "name": "Curse",
-          "pct": 33.333
+          "pct": 25
         }
       ],
       "items": [
         {
+          "name": "Scope Lens",
+          "pct": 25
+        },
+        {
           "name": "Life Orb",
-          "pct": 33.333
+          "pct": 25
         },
         {
           "name": "Babiri Berry",
-          "pct": 33.333
+          "pct": 25
         },
         {
           "name": "Expert Belt",
-          "pct": 33.333
+          "pct": 25
         }
       ],
       "abilities": [
@@ -5382,42 +5492,46 @@
       "usage": null,
       "moves": [
         {
-          "name": "Dazzling Gleam",
-          "pct": 100
-        },
-        {
           "name": "Trick Room",
           "pct": 100
         },
         {
           "name": "Expanding Force",
-          "pct": 90
+          "pct": 92.308
+        },
+        {
+          "name": "Dazzling Gleam",
+          "pct": 92.308
         },
         {
           "name": "Protect",
-          "pct": 70
+          "pct": 76.923
         },
         {
           "name": "Psychic",
-          "pct": 20
+          "pct": 15.385
+        },
+        {
+          "name": "Draining Kiss",
+          "pct": 7.692
         },
         {
           "name": "Mystical Fire",
-          "pct": 10
+          "pct": 7.692
         },
         {
           "name": "Psyshock",
-          "pct": 10
+          "pct": 7.692
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 90
+          "pct": 92.308
         },
         {
           "name": "Leftovers",
-          "pct": 10
+          "pct": 7.692
         }
       ],
       "abilities": [
@@ -5440,45 +5554,45 @@
         },
         {
           "name": "Protect",
-          "pct": 50
-        },
-        {
-          "name": "Night Slash",
-          "pct": 37.5
-        },
-        {
-          "name": "Trick Room",
-          "pct": 37.5
-        },
-        {
-          "name": "Wide Guard",
-          "pct": 37.5
+          "pct": 60
         },
         {
           "name": "Night Shade",
-          "pct": 12.5
+          "pct": 30
+        },
+        {
+          "name": "Night Slash",
+          "pct": 30
+        },
+        {
+          "name": "Trick Room",
+          "pct": 30
+        },
+        {
+          "name": "Wide Guard",
+          "pct": 30
         },
         {
           "name": "X-Scissor",
-          "pct": 12.5
+          "pct": 10
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 50
+          "pct": 60
         },
         {
           "name": "Focus Sash",
-          "pct": 25
+          "pct": 20
         },
         {
           "name": "Iron Ball",
-          "pct": 12.5
+          "pct": 10
         },
         {
           "name": "Choice Band",
-          "pct": 12.5
+          "pct": 10
         }
       ],
       "abilities": [
@@ -5492,72 +5606,72 @@
       "usage": null,
       "moves": [
         {
-          "name": "Ice Shard",
-          "pct": 95.455
-        },
-        {
           "name": "High Horsepower",
-          "pct": 86.364
+          "pct": 89.655
         },
         {
-          "name": "Protect",
-          "pct": 81.818
+          "name": "Ice Shard",
+          "pct": 86.207
         },
         {
           "name": "Icicle Crash",
-          "pct": 77.273
+          "pct": 79.31
+        },
+        {
+          "name": "Protect",
+          "pct": 75.862
         },
         {
           "name": "Rock Slide",
-          "pct": 27.273
+          "pct": 34.483
         },
         {
           "name": "Earthquake",
-          "pct": 22.727
+          "pct": 24.138
+        },
+        {
+          "name": "Icicle Spear",
+          "pct": 3.448
         },
         {
           "name": "Stomping Tantrum",
-          "pct": 4.545
-        },
-        {
-          "name": "Heavy Slam",
-          "pct": 4.545
+          "pct": 3.448
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 45.455
+          "pct": 41.379
         },
         {
           "name": "Life Orb",
-          "pct": 31.818
-        },
-        {
-          "name": "Expert Belt",
-          "pct": 9.091
+          "pct": 31.034
         },
         {
           "name": "Choice Scarf",
-          "pct": 4.545
+          "pct": 13.793
+        },
+        {
+          "name": "Expert Belt",
+          "pct": 6.897
         },
         {
           "name": "Choice Band",
-          "pct": 4.545
+          "pct": 3.448
         },
         {
           "name": "Adrenaline Orb",
-          "pct": 4.545
+          "pct": 3.448
         }
       ],
       "abilities": [
         {
           "name": "Oblivious",
-          "pct": 95.455
+          "pct": 96.552
         },
         {
           "name": "Thick Fat",
-          "pct": 4.545
+          "pct": 3.448
         }
       ]
     },
@@ -5574,27 +5688,27 @@
         },
         {
           "name": "Protect",
-          "pct": 70
+          "pct": 72.727
         },
         {
           "name": "Nasty Plot",
-          "pct": 40
+          "pct": 45.455
         },
         {
           "name": "Calm Mind",
-          "pct": 30
+          "pct": 27.273
         },
         {
           "name": "Detect",
-          "pct": 30
+          "pct": 27.273
         },
         {
           "name": "Vacuum Wave",
-          "pct": 20
+          "pct": 18.182
         },
         {
           "name": "Life Dew",
-          "pct": 10
+          "pct": 9.091
         }
       ],
       "items": [
@@ -5623,51 +5737,51 @@
         },
         {
           "name": "Play Rough",
-          "pct": 66.667
+          "pct": 70
         },
         {
           "name": "Wood Hammer",
-          "pct": 44.444
+          "pct": 40
         },
         {
           "name": "Encore",
-          "pct": 33.333
+          "pct": 30
         },
         {
           "name": "Protect",
-          "pct": 22.222
+          "pct": 20
+        },
+        {
+          "name": "Feint",
+          "pct": 10
         },
         {
           "name": "Knock Off",
-          "pct": 11.111
-        },
-        {
-          "name": "Thunder Wave",
-          "pct": 11.111
+          "pct": 10
         }
       ],
       "items": [
         {
           "name": "Assault Vest",
-          "pct": 66.667
+          "pct": 70
         },
         {
           "name": "Eject Button",
-          "pct": 22.222
+          "pct": 20
         },
         {
           "name": "Shuca Berry",
-          "pct": 11.111
+          "pct": 10
         }
       ],
       "abilities": [
         {
           "name": "Mold Breaker",
-          "pct": 88.889
+          "pct": 90
         },
         {
           "name": "Own Tempo",
-          "pct": 11.111
+          "pct": 10
         }
       ]
     },
@@ -5688,31 +5802,31 @@
         },
         {
           "name": "Ice Punch",
-          "pct": 71.429
+          "pct": 66.667
         },
         {
           "name": "Stone Edge",
-          "pct": 28.571
+          "pct": 33.333
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "pct": 57.143
+          "pct": 55.556
         },
         {
           "name": "Focus Sash",
-          "pct": 42.857
+          "pct": 44.444
         }
       ],
       "abilities": [
         {
           "name": "Iron Fist",
-          "pct": 85.714
+          "pct": 77.778
         },
         {
           "name": "No Guard",
-          "pct": 14.286
+          "pct": 22.222
         }
       ]
     },
@@ -5725,27 +5839,27 @@
         },
         {
           "name": "Dazzling Gleam",
-          "pct": 86.527
+          "pct": 85.359
         },
         {
           "name": "Moonblast",
-          "pct": 77.246
+          "pct": 78.177
         },
         {
           "name": "Calm Mind",
-          "pct": 75.749
+          "pct": 76.243
         },
         {
           "name": "Draining Kiss",
-          "pct": 34.132
+          "pct": 34.254
         },
         {
           "name": "Light of Ruin",
-          "pct": 23.653
+          "pct": 23.481
         },
         {
           "name": "Tearful Look",
-          "pct": 1.497
+          "pct": 1.381
         }
       ],
       "items": [
@@ -5757,11 +5871,11 @@
       "abilities": [
         {
           "name": "Flower Veil",
-          "pct": 97.305
+          "pct": 96.961
         },
         {
           "name": "Fairy Aura",
-          "pct": 2.395
+          "pct": 2.762
         }
       ]
     },
@@ -6047,28 +6161,28 @@
       "usage": null,
       "moves": [
         {
-          "name": "Body Press",
-          "pct": 100
-        },
-        {
           "name": "Heavy Slam",
           "pct": 100
         },
         {
-          "name": "Protect",
-          "pct": 85.714
+          "name": "Body Press",
+          "pct": 100
         },
         {
           "name": "Iron Defense",
-          "pct": 85.714
+          "pct": 87.5
+        },
+        {
+          "name": "Protect",
+          "pct": 87.5
         },
         {
           "name": "Rock Slide",
-          "pct": 14.286
+          "pct": 12.5
         },
         {
           "name": "Icy Wind",
-          "pct": 14.286
+          "pct": 12.5
         }
       ],
       "items": [
@@ -6093,55 +6207,59 @@
         },
         {
           "name": "Trick Room",
-          "pct": 66.667
+          "pct": 60
         },
         {
           "name": "Expanding Force",
-          "pct": 33.333
-        },
-        {
-          "name": "Shadow Ball",
-          "pct": 33.333
-        },
-        {
-          "name": "Brick Break",
-          "pct": 33.333
+          "pct": 60
         },
         {
           "name": "Protect",
-          "pct": 33.333
+          "pct": 40
+        },
+        {
+          "name": "Brick Break",
+          "pct": 40
+        },
+        {
+          "name": "Shadow Ball",
+          "pct": 40
         },
         {
           "name": "Psychic",
-          "pct": 33.333
+          "pct": 20
         },
         {
           "name": "Reflect",
-          "pct": 33.333
+          "pct": 20
         }
       ],
       "items": [
         {
+          "name": "Leftovers",
+          "pct": 40
+        },
+        {
           "name": "Focus Band",
-          "pct": 33.333
+          "pct": 20
         },
         {
           "name": "Colbur Berry",
-          "pct": 33.333
+          "pct": 20
         },
         {
           "name": "Sitrus Berry",
-          "pct": 33.333
+          "pct": 20
         }
       ],
       "abilities": [
         {
           "name": "Telepathy",
-          "pct": 66.667
+          "pct": 60
         },
         {
           "name": "Inner Focus",
-          "pct": 33.333
+          "pct": 40
         }
       ]
     },
@@ -6220,15 +6338,15 @@
         },
         {
           "name": "Drain Punch",
-          "pct": 75
-        },
-        {
-          "name": "Protect",
-          "pct": 75
+          "pct": 83.333
         },
         {
           "name": "Mach Punch",
-          "pct": 50
+          "pct": 66.667
+        },
+        {
+          "name": "Protect",
+          "pct": 66.667
         },
         {
           "name": "Bulk Up",
@@ -6236,11 +6354,11 @@
         },
         {
           "name": "Knock Off",
-          "pct": 25
+          "pct": 16.667
         },
         {
           "name": "Focus Blast",
-          "pct": 25
+          "pct": 16.667
         }
       ],
       "items": [
@@ -6252,11 +6370,11 @@
       "abilities": [
         {
           "name": "Hyper Cutter",
-          "pct": 75
+          "pct": 83.333
         },
         {
           "name": "Anger Point",
-          "pct": 25
+          "pct": 16.667
         }
       ]
     },
@@ -6273,25 +6391,33 @@
         },
         {
           "name": "Leech Life",
-          "pct": 100
-        },
-        {
-          "name": "Soak",
-          "pct": 50
+          "pct": 66.667
         },
         {
           "name": "Protect",
-          "pct": 50
+          "pct": 66.667
+        },
+        {
+          "name": "Soak",
+          "pct": 33.333
+        },
+        {
+          "name": "Infestation",
+          "pct": 33.333
         }
       ],
       "items": [
         {
           "name": "Grassy Seed",
-          "pct": 50
+          "pct": 33.333
+        },
+        {
+          "name": "Mystic Water",
+          "pct": 33.333
         },
         {
           "name": "Leftovers",
-          "pct": 50
+          "pct": 33.333
         }
       ],
       "abilities": [
@@ -6306,49 +6432,49 @@
       "moves": [
         {
           "name": "Fissure",
-          "pct": 75
+          "pct": 78.571
         },
         {
           "name": "Protect",
-          "pct": 75
+          "pct": 78.571
         },
         {
           "name": "Stockpile",
-          "pct": 58.333
-        },
-        {
-          "name": "Double-Edge",
-          "pct": 41.667
+          "pct": 64.286
         },
         {
           "name": "Smack Down",
-          "pct": 41.667
+          "pct": 50
+        },
+        {
+          "name": "Double-Edge",
+          "pct": 35.714
         },
         {
           "name": "Yawn",
-          "pct": 25
+          "pct": 21.429
         },
         {
           "name": "High Horsepower",
-          "pct": 25
+          "pct": 21.429
         },
         {
           "name": "Superpower",
-          "pct": 16.667
+          "pct": 14.286
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "pct": 75
+          "pct": 78.571
         },
         {
           "name": "Choice Band",
-          "pct": 16.667
+          "pct": 14.286
         },
         {
           "name": "Assault Vest",
-          "pct": 8.333
+          "pct": 7.143
         }
       ],
       "abilities": [
@@ -6362,72 +6488,76 @@
       "usage": null,
       "moves": [
         {
-          "name": "Protect",
-          "pct": 95
+          "name": "Dark Pulse",
+          "pct": 86.364
         },
         {
-          "name": "Dark Pulse",
-          "pct": 90
+          "name": "Protect",
+          "pct": 86.364
         },
         {
           "name": "Water Shuriken",
-          "pct": 65
+          "pct": 63.636
         },
         {
           "name": "Icy Wind",
-          "pct": 35
+          "pct": 36.364
         },
         {
           "name": "Ice Beam",
-          "pct": 35
+          "pct": 31.818
         },
         {
           "name": "Blizzard",
-          "pct": 25
+          "pct": 22.727
         },
         {
           "name": "Hydro Pump",
-          "pct": 15
+          "pct": 18.182
         },
         {
           "name": "Surf",
-          "pct": 15
+          "pct": 13.636
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "pct": 65
+          "pct": 63.636
         },
         {
           "name": "Life Orb",
-          "pct": 15
+          "pct": 13.636
         },
         {
           "name": "Choice Specs",
-          "pct": 10
+          "pct": 9.091
+        },
+        {
+          "name": "Weakness Policy",
+          "pct": 4.545
         },
         {
           "name": "Sitrus Berry",
-          "pct": 5
+          "pct": 4.545
         },
         {
           "name": "Mirror Herb",
-          "pct": 5
+          "pct": 4.545
         }
       ],
       "abilities": [
         {
           "name": "Battle Bond",
-          "pct": 60
+          "pct": 63.636
         },
         {
           "name": "Protean",
-          "pct": 25
+          "pct": 22.727
         },
         {
           "name": "Torrent",
-          "pct": 15
+          "pct": 13.636
         }
       ]
     },
@@ -6521,52 +6651,32 @@
       "usage": null,
       "moves": [
         {
-          "name": "Leech Life",
+          "name": "First Impression",
           "pct": 100
         },
         {
-          "name": "Protect",
-          "pct": 92.308
-        },
-        {
           "name": "Iron Head",
-          "pct": 86.154
-        },
-        {
-          "name": "Drill Run",
-          "pct": 44.615
+          "pct": 100
         },
         {
           "name": "Sucker Punch",
-          "pct": 35.385
+          "pct": 100
         },
         {
-          "name": "Swords Dance",
-          "pct": 24.615
-        },
-        {
-          "name": "Aqua Jet",
-          "pct": 4.615
-        },
-        {
-          "name": "Throat Chop",
-          "pct": 4.615
+          "name": "Leech Life",
+          "pct": 100
         }
       ],
       "items": [
         {
-          "name": "Golisopite",
+          "name": "Life Orb",
           "pct": 100
         }
       ],
       "abilities": [
         {
           "name": "Emergency Exit",
-          "pct": 98.462
-        },
-        {
-          "name": "Tough Claws",
-          "pct": 1.538
+          "pct": 100
         }
       ]
     },
@@ -6607,32 +6717,52 @@
       "usage": null,
       "moves": [
         {
-          "name": "Trick Room",
-          "pct": 100
-        },
-        {
           "name": "Psychic Terrain",
           "pct": 100
         },
         {
+          "name": "Trick Room",
+          "pct": 66.667
+        },
+        {
           "name": "Helping Hand",
-          "pct": 100
+          "pct": 66.667
         },
         {
           "name": "Protect",
-          "pct": 100
+          "pct": 66.667
+        },
+        {
+          "name": "Gravity",
+          "pct": 33.333
+        },
+        {
+          "name": "Expanding Force",
+          "pct": 33.333
+        },
+        {
+          "name": "Fake Out",
+          "pct": 33.333
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "pct": 100
+          "pct": 66.667
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 33.333
         }
       ],
       "abilities": [
         {
           "name": "Keen Eye",
-          "pct": 100
+          "pct": 66.667
+        },
+        {
+          "name": "Prankster",
+          "pct": 33.333
         }
       ]
     },
@@ -6776,25 +6906,33 @@
         },
         {
           "name": "Protect",
-          "pct": 100
+          "pct": 66.667
         },
         {
           "name": "Icy Wind",
-          "pct": 50
+          "pct": 66.667
+        },
+        {
+          "name": "Ice Shard",
+          "pct": 33.333
         },
         {
           "name": "Sheer Cold",
-          "pct": 50
+          "pct": 33.333
         }
       ],
       "items": [
         {
           "name": "Never-Melt Ice",
-          "pct": 50
+          "pct": 33.333
+        },
+        {
+          "name": "Choice Scarf",
+          "pct": 33.333
         },
         {
           "name": "Mirror Herb",
-          "pct": 50
+          "pct": 33.333
         }
       ],
       "abilities": [
