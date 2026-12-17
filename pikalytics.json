@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T13:23:14.558Z",
+  "updated": "2026-12-17T08:17:16.993Z",
   "format": "championstournaments",
-  "count": 125,
+  "count": 126,
   "pokemon": {
     "Rillaboom": {
       "usage": 60.96,
@@ -7364,6 +7364,71 @@
         {
           "name": "Ice Body",
           "pct": 27.273
+        }
+      ]
+    },
+    "Arcanine": {
+      "usage": null,
+      "moves": [
+        {
+          "name": "Flare Blitz",
+          "pct": 100
+        },
+        {
+          "name": "Extreme Speed",
+          "pct": 100
+        },
+        {
+          "name": "Protect",
+          "pct": 90
+        },
+        {
+          "name": "Will-O-Wisp",
+          "pct": 70
+        },
+        {
+          "name": "Wild Charge",
+          "pct": 10
+        },
+        {
+          "name": "Snarl",
+          "pct": 10
+        },
+        {
+          "name": "Howl",
+          "pct": 10
+        },
+        {
+          "name": "Head Smash",
+          "pct": 10
+        }
+      ],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "pct": 50
+        },
+        {
+          "name": "Mirror Herb",
+          "pct": 30
+        },
+        {
+          "name": "Assault Vest",
+          "pct": 10
+        },
+        {
+          "name": "Focus Sash",
+          "pct": 10
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Intimidate",
+          "pct": 90
+        },
+        {
+          "name": "Rock Head",
+          "pct": 10
         }
       ]
     },
