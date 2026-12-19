@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:11:15.024Z",
+  "updated": "2026-12-19T08:54:38.699Z",
   "format": "championstournaments",
   "tournaments": {
     "69d7114dc734cfa1af2b581d": {
@@ -389575,57 +389575,220 @@
           "draws": 0
         }
       }
+    },
+    "6b131091e0b5cca158bc3de4": {
+      "name": "Mamoswine Online 12-18-26",
+      "date": "2026-12-19",
+      "total_teams": 6,
+      "pokemon": {
+        "Sneasler": {
+          "teams": 3,
+          "wins": 4,
+          "losses": 5,
+          "draws": 0
+        },
+        "Heatran": {
+          "teams": 3,
+          "wins": 5,
+          "losses": 4,
+          "draws": 0
+        },
+        "Rillaboom": {
+          "teams": 3,
+          "wins": 5,
+          "losses": 4,
+          "draws": 0
+        },
+        "Regieleki": {
+          "teams": 3,
+          "wins": 5,
+          "losses": 4,
+          "draws": 0
+        },
+        "Alolan Ninetales": {
+          "teams": 2,
+          "wins": 2,
+          "losses": 4,
+          "draws": 0
+        },
+        "Froslass": {
+          "teams": 2,
+          "wins": 4,
+          "losses": 2,
+          "draws": 0
+        },
+        "Tatsugiri Droopy Form": {
+          "teams": 1,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Delphox": {
+          "teams": 1,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Dondozo": {
+          "teams": 1,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Sinistcha": {
+          "teams": 1,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Kingambit": {
+          "teams": 1,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0
+        },
+        "Raichu": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Staraptor": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Basculegion": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Latias": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Porygon-Z": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Primarina": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Tsareena": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Salamence": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Gardevoir": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Absol": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Indeedee ♀": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Gholdengo": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Garchomp": {
+          "teams": 1,
+          "wins": 1,
+          "losses": 2,
+          "draws": 0
+        },
+        "Baxcalibur": {
+          "teams": 1,
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        },
+        "Floette": {
+          "teams": 1,
+          "wins": 3,
+          "losses": 0,
+          "draws": 0
+        }
+      }
     }
   },
   "aggregate": {
-    "total_teams": 55825,
-    "tournament_count": 1056,
+    "total_teams": 55831,
+    "tournament_count": 1057,
     "pokemon": {
       "Incineroar": {
         "teams": 18085,
-        "usage_pct": 32.4,
+        "usage_pct": 32.39,
         "wins": 45556,
         "losses": 47504,
         "draws": 118,
         "win_rate": 48.95
       },
       "Sneasler": {
-        "teams": 18615,
+        "teams": 18618,
         "usage_pct": 33.35,
-        "wins": 48748,
-        "losses": 48726,
+        "wins": 48752,
+        "losses": 48731,
         "draws": 95,
         "win_rate": 50.01
       },
       "Garchomp": {
-        "teams": 19726,
-        "usage_pct": 35.34,
-        "wins": 51339,
-        "losses": 51166,
+        "teams": 19727,
+        "usage_pct": 35.33,
+        "wins": 51340,
+        "losses": 51168,
         "draws": 145,
         "win_rate": 50.08
       },
       "Sinistcha": {
-        "teams": 13833,
+        "teams": 13834,
         "usage_pct": 24.78,
-        "wins": 34605,
-        "losses": 36480,
+        "wins": 34607,
+        "losses": 36481,
         "draws": 69,
         "win_rate": 48.68
       },
       "Kingambit": {
-        "teams": 19480,
+        "teams": 19481,
         "usage_pct": 34.89,
-        "wins": 53783,
-        "losses": 48964,
+        "wins": 53785,
+        "losses": 48965,
         "draws": 130,
         "win_rate": 52.35
       },
       "Basculegion": {
-        "teams": 16798,
+        "teams": 16799,
         "usage_pct": 30.09,
-        "wins": 46505,
-        "losses": 42468,
+        "wins": 46506,
+        "losses": 42470,
         "draws": 128,
         "win_rate": 52.27
       },
@@ -389655,7 +389818,7 @@
       },
       "Pelipper": {
         "teams": 7590,
-        "usage_pct": 13.6,
+        "usage_pct": 13.59,
         "wins": 19866,
         "losses": 20013,
         "draws": 43,
@@ -389702,12 +389865,12 @@
         "win_rate": 50.91
       },
       "Floette": {
-        "teams": 1410,
+        "teams": 1411,
         "usage_pct": 2.53,
-        "wins": 3912,
+        "wins": 3915,
         "losses": 3562,
         "draws": 6,
-        "win_rate": 52.34
+        "win_rate": 52.36
       },
       "Talonflame": {
         "teams": 2840,
@@ -389743,7 +389906,7 @@
       },
       "Archaludon": {
         "teams": 7595,
-        "usage_pct": 13.61,
+        "usage_pct": 13.6,
         "wins": 19871,
         "losses": 20095,
         "draws": 54,
@@ -389758,18 +389921,18 @@
         "win_rate": 48.11
       },
       "Alolan Ninetales": {
-        "teams": 2752,
+        "teams": 2754,
         "usage_pct": 4.93,
-        "wins": 6675,
-        "losses": 7069,
+        "wins": 6677,
+        "losses": 7073,
         "draws": 27,
-        "win_rate": 48.57
+        "win_rate": 48.56
       },
       "Primarina": {
-        "teams": 1764,
+        "teams": 1765,
         "usage_pct": 3.16,
-        "wins": 4324,
-        "losses": 4862,
+        "wins": 4325,
+        "losses": 4864,
         "draws": 5,
         "win_rate": 47.07
       },
@@ -389790,10 +389953,10 @@
         "win_rate": 49.71
       },
       "Froslass": {
-        "teams": 4248,
+        "teams": 4250,
         "usage_pct": 7.61,
-        "wins": 11343,
-        "losses": 11092,
+        "wins": 11347,
+        "losses": 11094,
         "draws": 26,
         "win_rate": 50.56
       },
@@ -389814,10 +389977,10 @@
         "win_rate": 48.92
       },
       "Gardevoir": {
-        "teams": 1997,
+        "teams": 1998,
         "usage_pct": 3.58,
-        "wins": 4971,
-        "losses": 5370,
+        "wins": 4972,
+        "losses": 5372,
         "draws": 11,
         "win_rate": 48.07
       },
@@ -389846,10 +390009,10 @@
         "win_rate": 48.78
       },
       "Delphox": {
-        "teams": 4391,
+        "teams": 4392,
         "usage_pct": 7.87,
-        "wins": 11781,
-        "losses": 11228,
+        "wins": 11783,
+        "losses": 11229,
         "draws": 28,
         "win_rate": 51.2
       },
@@ -389887,7 +390050,7 @@
       },
       "Sylveon": {
         "teams": 7082,
-        "usage_pct": 12.69,
+        "usage_pct": 12.68,
         "wins": 17627,
         "losses": 18171,
         "draws": 66,
@@ -390110,12 +390273,12 @@
         "win_rate": 45.49
       },
       "Tsareena": {
-        "teams": 1173,
+        "teams": 1174,
         "usage_pct": 2.1,
-        "wins": 2842,
-        "losses": 3153,
+        "wins": 2843,
+        "losses": 3155,
         "draws": 7,
-        "win_rate": 47.41
+        "win_rate": 47.4
       },
       "Hisuian Zoroark": {
         "teams": 647,
@@ -390143,7 +390306,7 @@
       },
       "Blastoise": {
         "teams": 2314,
-        "usage_pct": 4.15,
+        "usage_pct": 4.14,
         "wins": 5793,
         "losses": 5950,
         "draws": 26,
@@ -390271,7 +390434,7 @@
       },
       "Scizor": {
         "teams": 1979,
-        "usage_pct": 3.55,
+        "usage_pct": 3.54,
         "wins": 5407,
         "losses": 5243,
         "draws": 9,
@@ -390566,12 +390729,12 @@
         "win_rate": 38.54
       },
       "Raichu": {
-        "teams": 3778,
+        "teams": 3779,
         "usage_pct": 6.77,
-        "wins": 8985,
-        "losses": 9798,
+        "wins": 8986,
+        "losses": 9800,
         "draws": 18,
-        "win_rate": 47.84
+        "win_rate": 47.83
       },
       "Mega Drampa": {
         "teams": 18,
@@ -391030,12 +391193,12 @@
         "win_rate": 40
       },
       "Absol": {
-        "teams": 103,
-        "usage_pct": 0.18,
-        "wins": 179,
-        "losses": 315,
+        "teams": 104,
+        "usage_pct": 0.19,
+        "wins": 180,
+        "losses": 317,
         "draws": 1,
-        "win_rate": 36.23
+        "win_rate": 36.22
       },
       "Salazzle": {
         "teams": 91,
@@ -391398,20 +391561,20 @@
         "win_rate": 0
       },
       "Dondozo": {
-        "teams": 2,
-        "usage_pct": 0,
-        "wins": 2,
-        "losses": 2,
+        "teams": 3,
+        "usage_pct": 0.01,
+        "wins": 4,
+        "losses": 3,
         "draws": 0,
-        "win_rate": 50
+        "win_rate": 57.14
       },
       "Tatsugiri Droopy Form": {
-        "teams": 2,
-        "usage_pct": 0,
-        "wins": 2,
-        "losses": 2,
+        "teams": 3,
+        "usage_pct": 0.01,
+        "wins": 4,
+        "losses": 3,
         "draws": 0,
-        "win_rate": 50
+        "win_rate": 57.14
       },
       "Arbok": {
         "teams": 19,
@@ -391534,10 +391697,10 @@
         "win_rate": 0
       },
       "Gholdengo": {
-        "teams": 3107,
+        "teams": 3108,
         "usage_pct": 5.57,
-        "wins": 7630,
-        "losses": 7850,
+        "wins": 7631,
+        "losses": 7852,
         "draws": 16,
         "win_rate": 49.29
       },
@@ -391862,12 +392025,12 @@
         "win_rate": 40
       },
       "Baxcalibur": {
-        "teams": 113,
+        "teams": 114,
         "usage_pct": 0.2,
-        "wins": 235,
+        "wins": 238,
         "losses": 274,
         "draws": 0,
-        "win_rate": 46.17
+        "win_rate": 46.48
       },
       "Zamazenta": {
         "teams": 1,
@@ -391926,10 +392089,10 @@
         "win_rate": 46.63
       },
       "Staraptor": {
-        "teams": 4579,
+        "teams": 4580,
         "usage_pct": 8.2,
-        "wins": 11436,
-        "losses": 11790,
+        "wins": 11437,
+        "losses": 11792,
         "draws": 33,
         "win_rate": 49.24
       },
@@ -391999,7 +392162,7 @@
       },
       "Sceptile": {
         "teams": 388,
-        "usage_pct": 0.7,
+        "usage_pct": 0.69,
         "wins": 618,
         "losses": 1061,
         "draws": 2,
@@ -392190,12 +392353,12 @@
         "win_rate": 0
       },
       "Rillaboom": {
-        "teams": 1210,
+        "teams": 1213,
         "usage_pct": 2.17,
-        "wins": 3008,
-        "losses": 2946,
+        "wins": 3013,
+        "losses": 2950,
         "draws": 2,
-        "win_rate": 50.52
+        "win_rate": 50.53
       },
       "Vespiquen": {
         "teams": 1,
@@ -392214,12 +392377,12 @@
         "win_rate": 0
       },
       "Salamence": {
-        "teams": 785,
+        "teams": 786,
         "usage_pct": 1.41,
-        "wins": 1946,
-        "losses": 1926,
+        "wins": 1947,
+        "losses": 1928,
         "draws": 1,
-        "win_rate": 50.26
+        "win_rate": 50.25
       },
       "Golisopod": {
         "teams": 364,
@@ -392230,12 +392393,12 @@
         "win_rate": 46.4
       },
       "Indeedee ♀": {
-        "teams": 412,
+        "teams": 413,
         "usage_pct": 0.74,
-        "wins": 867,
-        "losses": 1054,
+        "wins": 868,
+        "losses": 1056,
         "draws": 0,
-        "win_rate": 45.13
+        "win_rate": 45.11
       },
       "Pawmot": {
         "teams": 94,
@@ -392358,18 +392521,18 @@
         "win_rate": 0
       },
       "Regieleki": {
-        "teams": 4,
+        "teams": 7,
         "usage_pct": 0.01,
-        "wins": 5,
-        "losses": 3,
+        "wins": 10,
+        "losses": 7,
         "draws": 0,
-        "win_rate": 62.5
+        "win_rate": 58.82
       },
       "Latias": {
-        "teams": 1,
+        "teams": 2,
         "usage_pct": 0,
-        "wins": 1,
-        "losses": 2,
+        "wins": 2,
+        "losses": 4,
         "draws": 0,
         "win_rate": 33.33
       },
@@ -392382,12 +392545,12 @@
         "win_rate": 100
       },
       "Heatran": {
-        "teams": 5,
+        "teams": 8,
         "usage_pct": 0.01,
-        "wins": 7,
-        "losses": 5,
+        "wins": 12,
+        "losses": 9,
         "draws": 0,
-        "win_rate": 58.33
+        "win_rate": 57.14
       },
       "Latios": {
         "teams": 3,
@@ -392404,6 +392567,14 @@
         "losses": 9,
         "draws": 0,
         "win_rate": 30.77
+      },
+      "Porygon-Z": {
+        "teams": 1,
+        "usage_pct": 0,
+        "wins": 1,
+        "losses": 2,
+        "draws": 0,
+        "win_rate": 33.33
       }
     }
   }
